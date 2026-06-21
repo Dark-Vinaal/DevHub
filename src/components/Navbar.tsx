@@ -1,0 +1,58 @@
+import { Search, Menu, Bookmark, Download, Github } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
+interface NavbarProps {
+  toggleSidebar: () => void;
+  openCommandPalette: () => void;
+}
+
+export default function Navbar({ toggleSidebar, openCommandPalette }: NavbarProps) {
+  return (
+    <header className="glass" style={{ position: 'sticky', top: 0, zIndex: 40, borderBottom: '1px solid var(--border-color)' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1rem 1.5rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+          <button onClick={toggleSidebar} className="btn-outline" style={{ padding: '0.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <Menu size={20} />
+          </button>
+          
+          <div 
+            onClick={openCommandPalette}
+            style={{ 
+              display: 'flex', 
+              alignItems: 'center', 
+              gap: '0.5rem',
+              background: 'var(--bg-tertiary)',
+              padding: '0.5rem 1rem',
+              borderRadius: '0.5rem',
+              border: '1px solid var(--border-color)',
+              cursor: 'text',
+              width: '300px'
+            }}
+          >
+            <Search size={16} color="var(--text-tertiary)" />
+            <span style={{ color: 'var(--text-tertiary)', fontSize: '0.875rem' }}>Search tools...</span>
+            <div style={{ marginLeft: 'auto', display: 'flex', gap: '0.25rem' }}>
+              <kbd style={{ background: 'var(--bg-card)', padding: '0.1rem 0.4rem', borderRadius: '4px', fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Ctrl</kbd>
+              <kbd style={{ background: 'var(--bg-card)', padding: '0.1rem 0.4rem', borderRadius: '4px', fontSize: '0.75rem', color: 'var(--text-secondary)' }}>K</kbd>
+            </div>
+          </div>
+        </div>
+
+        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+          <Link to="/downloads" className="btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }}>
+            <Download size={16} />
+            <span>Downloads</span>
+          </Link>
+          <Link to="/bookmarks" className="btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }}>
+            <Bookmark size={16} />
+            <span>Bookmarks</span>
+          </Link>
+          <a href="https://github.com" target="_blank" rel="noreferrer" className="btn-primary" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <Github size={16} />
+            <span>Contribute</span>
+          </a>
+        </div>
+      </div>
+    </header>
+  );
+}

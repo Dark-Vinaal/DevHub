@@ -1,0 +1,5996 @@
+[
+  {
+    "id": 1,
+    "name": "ChatGPT",
+    "url": "https://chat.openai.com",
+    "category": "ai",
+    "subcategory": "Chatbots",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Claude",
+    "url": "https://claude.ai",
+    "category": "ai",
+    "subcategory": "Chatbots",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Gemini",
+    "url": "https://gemini.google.com",
+    "category": "ai",
+    "subcategory": "Chatbots",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Grok",
+    "url": "https://grok.com",
+    "category": "ai",
+    "subcategory": "Chatbots",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Deepseek",
+    "url": "https://chat.deepseek.com",
+    "category": "ai",
+    "subcategory": "Chatbots",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "category": "ai",
+    "subcategory": "Chatbots",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "ChatGPT",
+    "url": "https://chat.openai.com",
+    "category": "ai",
+    "subcategory": "Image Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "DALL·E",
+    "url": "https://openai.com/dall-e",
+    "category": "ai",
+    "subcategory": "Image Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Bing Image Creator",
+    "url": "https://www.bing.com/create",
+    "category": "ai",
+    "subcategory": "Image Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Leonardo AI",
+    "url": "https://leonardo.ai",
+    "category": "ai",
+    "subcategory": "Image Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Playground AI",
+    "url": "https://playgroundai.com",
+    "category": "ai",
+    "subcategory": "Image Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Pika Labs",
+    "url": "https://pikalabs.com",
+    "category": "ai",
+    "subcategory": "Video Animataion",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Runway",
+    "url": "https://runwayml.com",
+    "category": "ai",
+    "subcategory": "Video Animataion",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Synthesia",
+    "url": "https://www.synthesia.io",
+    "category": "ai",
+    "subcategory": "Video Animataion",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "HeyGen",
+    "url": "https://www.heygen.com",
+    "category": "ai",
+    "subcategory": "Video Animataion",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Descript",
+    "url": "https://www.descript.com",
+    "category": "ai",
+    "subcategory": "Video Animataion",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "category": "ai",
+    "subcategory": "Voice Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Play.ht",
+    "url": "https://play.ht",
+    "category": "ai",
+    "subcategory": "Voice Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Uberduck.ai",
+    "url": "https://uberduck.ai",
+    "category": "ai",
+    "subcategory": "Voice Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Audacity",
+    "url": "https://www.audacityteam.org",
+    "category": "ai",
+    "subcategory": "Voice Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Speak.ai",
+    "url": "https://www.speak.ai",
+    "category": "ai",
+    "subcategory": "Voice Generation",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Replit",
+    "url": "https://replit.com/refer/darkxzz999",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Lovable",
+    "url": "https://lovable.dev/invite/3ea6d4b3-3bd0-4b0c-94e5-a028024a536c",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Bolt",
+    "url": "https://bolt.new/?rid=myncma",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Emergent",
+    "url": "https://app.emergent.sh/register?ref=vina655344",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "V0",
+    "url": "https://v0.app/ref/XIGPKR",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "CodePen",
+    "url": "https://codepen.io",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Poe AI",
+    "url": "https://poe.com/CodaAi",
+    "category": "ai",
+    "subcategory": "Vibe Coding Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Unsplash",
+    "url": "https://unsplash.com",
+    "category": "assets",
+    "subcategory": "Stock Images",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 30,
+    "name": "Pexels",
+    "url": "https://pexels.com",
+    "category": "assets",
+    "subcategory": "Stock Images",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 31,
+    "name": "Pixabay",
+    "url": "https://pixabay.com",
+    "category": "assets",
+    "subcategory": "Stock Images",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 32,
+    "name": "Freepik",
+    "url": "https://freepik.com",
+    "category": "assets",
+    "subcategory": "Stock Images",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 33,
+    "name": "Adobe Stock",
+    "url": "https://stock.adobe.com",
+    "category": "assets",
+    "subcategory": "Stock Images",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 34,
+    "name": "Flaticon",
+    "url": "https://flaticon.com",
+    "category": "assets",
+    "subcategory": "Icons & Vectors",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 35,
+    "name": "IconScout",
+    "url": "https://iconscout.com",
+    "category": "assets",
+    "subcategory": "Icons & Vectors",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 36,
+    "name": "Noun Project",
+    "url": "https://thenounproject.com",
+    "category": "assets",
+    "subcategory": "Icons & Vectors",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 37,
+    "name": "Lordicon",
+    "url": "https://lordicon.com",
+    "category": "assets",
+    "subcategory": "Icons & Vectors",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 38,
+    "name": "IconFinder",
+    "url": "https://iconfinder.com",
+    "category": "assets",
+    "subcategory": "Icons & Vectors",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 39,
+    "name": "Figma",
+    "url": "https://figma.com",
+    "category": "assets",
+    "subcategory": "UI/UX Design Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 40,
+    "name": "Adobe XD",
+    "url": "https://adobe.com/xd",
+    "category": "assets",
+    "subcategory": "UI/UX Design Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 41,
+    "name": "Sketch",
+    "url": "https://sketch.com",
+    "category": "assets",
+    "subcategory": "UI/UX Design Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 42,
+    "name": "Uizard",
+    "url": "https://uizard.io",
+    "category": "assets",
+    "subcategory": "UI/UX Design Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 43,
+    "name": "Framer",
+    "url": "https://framer.com",
+    "category": "assets",
+    "subcategory": "UI/UX Design Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 44,
+    "name": "AWS (Amazon Web Services)",
+    "url": "https://aws.amazon.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 45,
+    "name": "Google Cloud Platform",
+    "url": "https://cloud.google.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 46,
+    "name": "Microsoft Azure",
+    "url": "https://azure.microsoft.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 47,
+    "name": "Oracle Cloud",
+    "url": "https://www.oracle.com/cloud",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 48,
+    "name": "IBM Cloud",
+    "url": "https://www.ibm.com/cloud",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 49,
+    "name": "Tencent Cloud",
+    "url": "https://cloud.tencent.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 50,
+    "name": "Alibaba Cloud",
+    "url": "https://www.alibabacloud.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 51,
+    "name": "Heroku",
+    "url": "https://www.heroku.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 52,
+    "name": "Netlify",
+    "url": "https://www.netlify.com/",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 53,
+    "name": "DigitalOcean",
+    "url": "https://www.digitalocean.com",
+    "category": "cloud",
+    "subcategory": "Cloud Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 54,
+    "name": "GitHub",
+    "url": "https://github.com",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 55,
+    "name": "GitLab",
+    "url": "https://gitlab.com",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 56,
+    "name": "Bitbucket",
+    "url": "https://bitbucket.org",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 57,
+    "name": "SourceForge",
+    "url": "https://sourceforge.net",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 58,
+    "name": "Codeberg",
+    "url": "https://codeberg.org",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 59,
+    "name": "Gitea",
+    "url": "https://gitea.io",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 60,
+    "name": "Launchpad",
+    "url": "https://launchpad.net",
+    "category": "cloud",
+    "subcategory": "Git & Code Hosting Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 61,
+    "name": "Replit",
+    "url": "https://replit.com/refer/darkxzz999",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "VS Code Online",
+    "url": "https://vscode.dev",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Visual Studio",
+    "url": "https://visualstudio.microsoft.com",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Google Colab",
+    "url": "https://colab.research.google.com",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "CodePen",
+    "url": "https://codepen.io",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "CodeSandbox",
+    "url": "https://codesandbox.io",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "StackBlitz",
+    "url": "https://stackblitz.com",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Glitch",
+    "url": "https://glitch.com",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Programiz",
+    "url": "https://www.programiz.com/python-programming/online-compiler/",
+    "category": "dev",
+    "subcategory": "Online IDEs & Code Editors",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Bolt",
+    "url": "https://bolt.new/?rid=myncma",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Replit",
+    "url": "https://replit.com/refer/darkxzz999",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Lovable",
+    "url": "https://lovable.dev/invite/3ea6d4b3-3bd0-4b0c-94e5-a028024a536c",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "V0",
+    "url": "https://v0.app/ref/XIGPKR",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "CodaAI (POE AI)",
+    "url": "https://poe.com/CodaAi",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "CodePen",
+    "url": "https://codepen.io",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "JSFiddle",
+    "url": "https://jsfiddle.net",
+    "category": "dev",
+    "subcategory": "Vibe Coding & Pair Programming",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "GitHub Copilot",
+    "url": "https://github.com/features/copilot",
+    "category": "dev",
+    "subcategory": "AI Coding Assistants",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Replit Ghostwriter",
+    "url": "https://replit.com/site/ghostwriter",
+    "category": "dev",
+    "subcategory": "AI Coding Assistants",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "TabNine",
+    "url": "https://tabnine.com",
+    "category": "dev",
+    "subcategory": "AI Coding Assistants",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Codeium",
+    "url": "https://codeium.com",
+    "category": "dev",
+    "subcategory": "AI Coding Assistants",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Cody AI",
+    "url": "https://sourcegraph.com/cody",
+    "category": "dev",
+    "subcategory": "AI Coding Assistants",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Postman",
+    "url": "https://www.postman.com",
+    "category": "dev",
+    "subcategory": "API & Testing Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Insomnia",
+    "url": "https://insomnia.rest",
+    "category": "dev",
+    "subcategory": "API & Testing Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Swagger",
+    "url": "https://swagger.io",
+    "category": "dev",
+    "subcategory": "API & Testing Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Hoppscotch",
+    "url": "https://hoppscotch.io",
+    "category": "dev",
+    "subcategory": "API & Testing Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "RapidAPI",
+    "url": "https://rapidapi.com",
+    "category": "dev",
+    "subcategory": "API & Testing Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "GitHub",
+    "url": "https://github.com",
+    "category": "dev",
+    "subcategory": "Version Control & Deployment",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "GitLab",
+    "url": "https://gitlab.com",
+    "category": "dev",
+    "subcategory": "Version Control & Deployment",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Firebase",
+    "url": "https://firebase.google.com",
+    "category": "dev",
+    "subcategory": "Version Control & Deployment",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Bitbucket",
+    "url": "https://bitbucket.org",
+    "category": "dev",
+    "subcategory": "Version Control & Deployment",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Vercel",
+    "url": "https://vercel.com",
+    "category": "dev",
+    "subcategory": "Version Control & Deployment",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Netlify",
+    "url": "https://netlify.com",
+    "category": "dev",
+    "subcategory": "Version Control & Deployment",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Chrome DevTools",
+    "url": "https://developer.chrome.com/docs/devtools/",
+    "category": "dev",
+    "subcategory": "Developer Resources",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "MDN Docs",
+    "url": "https://developer.mozilla.org",
+    "category": "dev",
+    "subcategory": "Developer Resources",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "DevDocs",
+    "url": "https://devdocs.io",
+    "category": "dev",
+    "subcategory": "Developer Resources",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Developer Roadmaps",
+    "url": "https://roadmap.sh",
+    "category": "dev",
+    "subcategory": "Developer Resources",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "CSS Tricks",
+    "url": "https://css-tricks.com",
+    "category": "dev",
+    "subcategory": "Developer Resources",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "FreeCodeCamp",
+    "url": "https://freecodecamp.org",
+    "category": "dev",
+    "subcategory": "Developer Resources",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Google Chrome",
+    "url": "https://www.google.com/chrome/",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Comet",
+    "url": "https://pplx.ai/vinaalm89813790",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Brave Browser",
+    "url": "https://brave.com",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Vivaldi Browser",
+    "url": "https://vivaldi.com/",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Mozilla Firefox",
+    "url": "https://www.mozilla.org/firefox/new/",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Microsoft Edge",
+    "url": "https://www.microsoft.com/edge",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Apple Safari",
+    "url": "https://www.apple.com/safari/",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Opera Browser",
+    "url": "https://www.opera.com",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Tor Browser",
+    "url": "https://www.torproject.org",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Chromium",
+    "url": "https://www.chromium.org",
+    "category": "dev",
+    "subcategory": "Browsers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "React",
+    "url": "https://react.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Angular",
+    "url": "https://angular.io",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Express.js",
+    "url": "https://expressjs.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Node.js",
+    "url": "https://nodejs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Next.js",
+    "url": "https://nextjs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Vue.js",
+    "url": "https://vuejs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Vite.js",
+    "url": "https://vitejs.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "jQuery",
+    "url": "https://jquery.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Svelte",
+    "url": "https://svelte.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Nuxt.js",
+    "url": "https://nuxt.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Three.js",
+    "url": "https://threejs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "D3.js",
+    "url": "https://d3js.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "React Bits",
+    "url": "https://reactbits.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "React",
+    "url": "https://react.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Angular",
+    "url": "https://angular.io",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Express.js",
+    "url": "https://expressjs.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Node.js",
+    "url": "https://nodejs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Next.js",
+    "url": "https://nextjs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Vue.js",
+    "url": "https://vuejs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Vite.js",
+    "url": "https://vitejs.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "jQuery",
+    "url": "https://jquery.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Svelte",
+    "url": "https://svelte.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Nuxt.js",
+    "url": "https://nuxt.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Three.js",
+    "url": "https://threejs.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "D3.js",
+    "url": "https://d3js.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "React Bits",
+    "url": "https://reactbits.dev",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - JavaScript",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Tailwind CSS",
+    "url": "https://tailwindcss.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Bootstrap",
+    "url": "https://getbootstrap.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Material UI",
+    "url": "https://mui.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Ant Design",
+    "url": "https://ant.design",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Bulma",
+    "url": "https://bulma.io",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Foundation",
+    "url": "https://foundation.zurb.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "UIkit",
+    "url": "https://getuikit.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Pure CSS",
+    "url": "https://purecss.io",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - CSS",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Spring",
+    "url": "https://spring.io",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Hibernate",
+    "url": "https://hibernate.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Apache Spark",
+    "url": "https://spark.apache.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Vaadin",
+    "url": "https://vaadin.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Apache Struts",
+    "url": "https://struts.apache.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Grails",
+    "url": "https://grails.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Quarkus",
+    "url": "https://quarkus.io",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Play Framework",
+    "url": "https://playframework.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Java",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Django",
+    "url": "https://django-project.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Flask",
+    "url": "https://flask.palletsprojects.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "FastAPI",
+    "url": "https://fastapi.tiangolo.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Pandas",
+    "url": "https://pandas.pydata.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "NumPy",
+    "url": "https://numpy.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Scikit-Learn",
+    "url": "https://scikit-learn.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "TensorFlow",
+    "url": "https://www.tensorflow.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "PyTorch",
+    "url": "https://pytorch.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Plotly",
+    "url": "https://plotly.com",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Matplotlib",
+    "url": "https://matplotlib.org",
+    "category": "dev",
+    "subcategory": "Libraries & Frameworks - Python",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "development"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "GIMP",
+    "url": "https://www.gimp.org",
+    "category": "editing",
+    "subcategory": "Image",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 162,
+    "name": "Photopea",
+    "url": "https://www.photopea.com",
+    "category": "editing",
+    "subcategory": "Image",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 163,
+    "name": "Krita",
+    "url": "https://krita.org",
+    "category": "editing",
+    "subcategory": "Image",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 164,
+    "name": "Pixlr",
+    "url": "https://pixlr.com",
+    "category": "editing",
+    "subcategory": "Image",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 165,
+    "name": "Canva",
+    "url": "https://www.canva.com",
+    "category": "editing",
+    "subcategory": "Image",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 166,
+    "name": "DaVinci Resolve",
+    "url": "https://www.blackmagicdesign.com/in/products/davinciresolve",
+    "category": "editing",
+    "subcategory": "Video",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 167,
+    "name": "CapCut",
+    "url": "https://www.capcut.com",
+    "category": "editing",
+    "subcategory": "Video",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 168,
+    "name": "Shotcut",
+    "url": "https://www.shotcut.org",
+    "category": "editing",
+    "subcategory": "Video",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 169,
+    "name": "Kdenlive",
+    "url": "https://kdenlive.org",
+    "category": "editing",
+    "subcategory": "Video",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 170,
+    "name": "Olive",
+    "url": "https://olivevideoeditor.org",
+    "category": "editing",
+    "subcategory": "Video",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 171,
+    "name": "OpenShot",
+    "url": "https://www.openshot.org",
+    "category": "editing",
+    "subcategory": "Video",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 172,
+    "name": "Audacity",
+    "url": "https://www.audacityteam.org",
+    "category": "editing",
+    "subcategory": "Audio",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 173,
+    "name": "Ocenaudio",
+    "url": "https://ocenaudio.com",
+    "category": "editing",
+    "subcategory": "Audio",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 174,
+    "name": "Canva",
+    "url": "https://www.canva.com/join/hfr-lnj-nyt",
+    "category": "editing",
+    "subcategory": "All in One Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 175,
+    "name": "Adobe Softwares",
+    "url": "https://www.adobe.com/",
+    "category": "editing",
+    "subcategory": "All in One Sites",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 176,
+    "name": "Steam",
+    "url": "https://store.steampowered.com",
+    "category": "games",
+    "subcategory": "PC Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 177,
+    "name": "Epic Games Store",
+    "url": "https://www.epicgames.com/store",
+    "category": "games",
+    "subcategory": "PC Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 178,
+    "name": "Ubisoft Store",
+    "url": "https://store.ubisoft.com",
+    "category": "games",
+    "subcategory": "PC Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 179,
+    "name": "Rockstar Games Launcher",
+    "url": "https://store.rockstargames.com",
+    "category": "games",
+    "subcategory": "PC Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 180,
+    "name": "PlayStation Store",
+    "url": "https://www.playstation.com/store",
+    "category": "games",
+    "subcategory": "Console Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 181,
+    "name": "Xbox Store",
+    "url": "https://www.xbox.com/en-US/microsoft-store",
+    "category": "games",
+    "subcategory": "Console Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 182,
+    "name": "Nintendo eShop",
+    "url": "https://store.nintendo.com",
+    "category": "games",
+    "subcategory": "Console Game Stores",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 183,
+    "name": "GOG",
+    "url": "https://www.gog.com",
+    "category": "games",
+    "subcategory": "Other Game Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 184,
+    "name": "itch.io",
+    "url": "https://itch.io",
+    "category": "games",
+    "subcategory": "Other Game Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 185,
+    "name": "EA App (Origin)",
+    "url": "https://www.origin.com",
+    "category": "games",
+    "subcategory": "Other Game Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 186,
+    "name": "Battle.net",
+    "url": "https://www.battle.net",
+    "category": "games",
+    "subcategory": "Other Game Platforms",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 187,
+    "name": "FreeCodeCamp",
+    "url": "https://freecodecamp.org",
+    "category": "learning",
+    "subcategory": "Coding & Development Tutorials",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "W3Schools",
+    "url": "https://www.w3schools.com",
+    "category": "learning",
+    "subcategory": "Coding & Development Tutorials",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "MDN Docs",
+    "url": "https://developer.mozilla.org",
+    "category": "learning",
+    "subcategory": "Coding & Development Tutorials",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "GeeksforGeeks",
+    "url": "https://geeksforgeeks.org",
+    "category": "learning",
+    "subcategory": "Coding & Development Tutorials",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "DevDocs",
+    "url": "https://devdocs.io",
+    "category": "learning",
+    "subcategory": "Coding & Development Tutorials",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Udemy",
+    "url": "https://refer.udemy.com/vinaalm898!fb0bb74762!a?locale=en",
+    "category": "learning",
+    "subcategory": "Online Courses & Learning",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Coursera",
+    "url": "https://coursera.org",
+    "category": "learning",
+    "subcategory": "Online Courses & Learning",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "edX",
+    "url": "https://edx.org",
+    "category": "learning",
+    "subcategory": "Online Courses & Learning",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Khan Academy",
+    "url": "https://khanacademy.org",
+    "category": "learning",
+    "subcategory": "Online Courses & Learning",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Pluralsight",
+    "url": "https://pluralsight.com",
+    "category": "learning",
+    "subcategory": "Online Courses & Learning",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Roadmap.sh",
+    "url": "https://roadmap.sh",
+    "category": "learning",
+    "subcategory": "Developer Roadmaps",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Frontend Mentor",
+    "url": "https://frontendmentor.io",
+    "category": "learning",
+    "subcategory": "Developer Roadmaps",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Exercism",
+    "url": "https://exercism.org",
+    "category": "learning",
+    "subcategory": "Developer Roadmaps",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "The Odin Project",
+    "url": "https://theodinproject.com",
+    "category": "learning",
+    "subcategory": "Developer Roadmaps",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "HackerRank",
+    "url": "https://hackerrank.com",
+    "category": "learning",
+    "subcategory": "Developer Roadmaps",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Remove.bg",
+    "url": "https://www.remove.bg/",
+    "category": "misc",
+    "subcategory": "Utilities",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 203,
+    "name": "Compress JPEG",
+    "url": "https://compressjpeg.com/",
+    "category": "misc",
+    "subcategory": "Utilities",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 204,
+    "name": "Photopea",
+    "url": "https://www.photopea.com/",
+    "category": "misc",
+    "subcategory": "Utilities",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 205,
+    "name": "ScreenRec",
+    "url": "https://screenrec.com/",
+    "category": "misc",
+    "subcategory": "Utilities",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 206,
+    "name": "Internet Archive",
+    "url": "https://archive.org/",
+    "category": "misc",
+    "subcategory": "Miscellaneous",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 207,
+    "name": "Speedtest.net",
+    "url": "https://www.speedtest.net/",
+    "category": "misc",
+    "subcategory": "Miscellaneous",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 208,
+    "name": "QR Code Generator",
+    "url": "https://www.qr-code-generator.com/",
+    "category": "misc",
+    "subcategory": "Miscellaneous",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 209,
+    "name": "Remove Background",
+    "url": "https://www.remove.bg/",
+    "category": "misc",
+    "subcategory": "Miscellaneous",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 210,
+    "name": "Down For Everyone Or Just Me",
+    "url": "https://downforeveryoneorjustme.com/",
+    "category": "misc",
+    "subcategory": "Miscellaneous",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 211,
+    "name": "Poki",
+    "url": "https://poki.com",
+    "category": "onlinegame",
+    "subcategory": "Casual Game Portals",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 212,
+    "name": "Crazy Games",
+    "url": "https://www.crazygames.com",
+    "category": "onlinegame",
+    "subcategory": "Casual Game Portals",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 213,
+    "name": "Miniclip",
+    "url": "https://www.miniclip.com",
+    "category": "onlinegame",
+    "subcategory": "Casual Game Portals",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 214,
+    "name": "Kizi",
+    "url": "https://www.kizi.com",
+    "category": "onlinegame",
+    "subcategory": "Casual Game Portals",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 215,
+    "name": "Krunker.io",
+    "url": "https://krunker.io",
+    "category": "onlinegame",
+    "subcategory": "Multiplayer Browser Games",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 216,
+    "name": "ShellShock.io",
+    "url": "https://shellshock.io",
+    "category": "onlinegame",
+    "subcategory": "Multiplayer Browser Games",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 217,
+    "name": "Slither.io",
+    "url": "https://slither.io",
+    "category": "onlinegame",
+    "subcategory": "Multiplayer Browser Games",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 218,
+    "name": "Surviv.io",
+    "url": "https://surviv.io",
+    "category": "onlinegame",
+    "subcategory": "Multiplayer Browser Games",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 219,
+    "name": "Addicting Games",
+    "url": "https://www.addictinggames.com",
+    "category": "onlinegame",
+    "subcategory": "Classic Game Collections",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 220,
+    "name": "Armor Games",
+    "url": "https://armorgames.com",
+    "category": "onlinegame",
+    "subcategory": "Classic Game Collections",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 221,
+    "name": "Kongregate",
+    "url": "https://kongregate.com",
+    "category": "onlinegame",
+    "subcategory": "Classic Game Collections",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 222,
+    "name": "Y8 Games",
+    "url": "https://y8.com",
+    "category": "onlinegame",
+    "subcategory": "Classic Game Collections",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 223,
+    "name": "Google Docs",
+    "url": "https://docs.google.com",
+    "category": "presentation",
+    "subcategory": "Document Creation",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 224,
+    "name": "Microsoft Word",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/word",
+    "category": "presentation",
+    "subcategory": "Document Creation",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 225,
+    "name": "Zoho Writer",
+    "url": "https://www.zoho.com/writer",
+    "category": "presentation",
+    "subcategory": "Document Creation",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 226,
+    "name": "ONLYOFFICE",
+    "url": "https://onlyoffice.com",
+    "category": "presentation",
+    "subcategory": "Document Creation",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 227,
+    "name": "Google Sheets",
+    "url": "https://sheets.google.com",
+    "category": "presentation",
+    "subcategory": "Spreadsheets",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 228,
+    "name": "Microsoft Excel",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/excel",
+    "category": "presentation",
+    "subcategory": "Spreadsheets",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 229,
+    "name": "Zoho Sheet",
+    "url": "https://www.zoho.com/sheet",
+    "category": "presentation",
+    "subcategory": "Spreadsheets",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 230,
+    "name": "Airtable",
+    "url": "https://airtable.com",
+    "category": "presentation",
+    "subcategory": "Spreadsheets",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 231,
+    "name": "Google Slides",
+    "url": "https://slides.google.com",
+    "category": "presentation",
+    "subcategory": "Presentations & Slides",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 232,
+    "name": "Microsoft PowerPoint",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/powerpoint",
+    "category": "presentation",
+    "subcategory": "Presentations & Slides",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 233,
+    "name": "Prezi",
+    "url": "https://prezi.com",
+    "category": "presentation",
+    "subcategory": "Presentations & Slides",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 234,
+    "name": "Zoho Show",
+    "url": "https://www.zoho.com/show",
+    "category": "presentation",
+    "subcategory": "Presentations & Slides",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 235,
+    "name": "Slides.com",
+    "url": "https://slides.com",
+    "category": "presentation",
+    "subcategory": "Presentations & Slides",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 236,
+    "name": "Adobe Acrobat Online",
+    "url": "https://www.adobe.com/acrobat/online.html",
+    "category": "presentation",
+    "subcategory": "PDF Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 237,
+    "name": "Smallpdf",
+    "url": "https://smallpdf.com",
+    "category": "presentation",
+    "subcategory": "PDF Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 238,
+    "name": "iLovePDF",
+    "url": "https://ilovepdf.com",
+    "category": "presentation",
+    "subcategory": "PDF Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 239,
+    "name": "PDFescape",
+    "url": "https://pdfescape.com",
+    "category": "presentation",
+    "subcategory": "PDF Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 240,
+    "name": "Sejda PDF",
+    "url": "https://sejda.com",
+    "category": "presentation",
+    "subcategory": "PDF Tools",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 241,
+    "name": "Trello",
+    "url": "https://trello.com",
+    "category": "productivity",
+    "subcategory": "Project Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 242,
+    "name": "ClickUp",
+    "url": "https://clickup.com",
+    "category": "productivity",
+    "subcategory": "Project Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 243,
+    "name": "Asana",
+    "url": "https://asana.com",
+    "category": "productivity",
+    "subcategory": "Project Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 244,
+    "name": "Monday",
+    "url": "https://monday.com",
+    "category": "productivity",
+    "subcategory": "Project Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 245,
+    "name": "Notion",
+    "url": "https://notion.so",
+    "category": "productivity",
+    "subcategory": "Project Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 246,
+    "name": "Slack",
+    "url": "https://slack.com",
+    "category": "productivity",
+    "subcategory": "Team Collaboration",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 247,
+    "name": "Discord",
+    "url": "https://discord.com",
+    "category": "productivity",
+    "subcategory": "Team Collaboration",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 248,
+    "name": "Miro",
+    "url": "https://miro.com",
+    "category": "productivity",
+    "subcategory": "Team Collaboration",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 249,
+    "name": "Figma",
+    "url": "https://figma.com",
+    "category": "productivity",
+    "subcategory": "Team Collaboration",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 250,
+    "name": "Loom",
+    "url": "https://loom.com",
+    "category": "productivity",
+    "subcategory": "Team Collaboration",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 251,
+    "name": "Todoist",
+    "url": "https://todoist.com",
+    "category": "productivity",
+    "subcategory": "Time & Task Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 252,
+    "name": "RescueTime",
+    "url": "https://rescueTime.com",
+    "category": "productivity",
+    "subcategory": "Time & Task Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 253,
+    "name": "Clockify",
+    "url": "https://clockify.me",
+    "category": "productivity",
+    "subcategory": "Time & Task Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 254,
+    "name": "Toggl",
+    "url": "https://toggle.com",
+    "category": "productivity",
+    "subcategory": "Time & Task Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 255,
+    "name": "Evernote",
+    "url": "https://evernote.com",
+    "category": "productivity",
+    "subcategory": "Time & Task Management",
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "id": 256,
+    "name": "VirusTotal",
+    "url": "https://virustotal.com",
+    "category": "security",
+    "subcategory": "Online Security & Privacy",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 257,
+    "name": "HaveIBeenPwned",
+    "url": "https://haveibeenpwned.com",
+    "category": "security",
+    "subcategory": "Online Security & Privacy",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 258,
+    "name": "ProtonMail",
+    "url": "https://proton.me",
+    "category": "security",
+    "subcategory": "Online Security & Privacy",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 259,
+    "name": "Cloudflare",
+    "url": "https://cloudflare.com",
+    "category": "security",
+    "subcategory": "Online Security & Privacy",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 260,
+    "name": "DuckDuckGo Privacy",
+    "url": "https://duckduckgo.com",
+    "category": "security",
+    "subcategory": "Online Security & Privacy",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 261,
+    "name": "NordVPN",
+    "url": "https://nordvpn.com",
+    "category": "security",
+    "subcategory": "VPN & Secure Browsing",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 262,
+    "name": "ExpressVPN",
+    "url": "https://expressvpn.com",
+    "category": "security",
+    "subcategory": "VPN & Secure Browsing",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 263,
+    "name": "ProtonVPN",
+    "url": "https://protonvpn.com",
+    "category": "security",
+    "subcategory": "VPN & Secure Browsing",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 264,
+    "name": "Surfshark",
+    "url": "https://surfshark.com",
+    "category": "security",
+    "subcategory": "VPN & Secure Browsing",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 265,
+    "name": "Brave Browser",
+    "url": "https://browser.brave.com",
+    "category": "security",
+    "subcategory": "VPN & Secure Browsing",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 266,
+    "name": "1Password",
+    "url": "https://1password.com",
+    "category": "security",
+    "subcategory": "Password Managers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 267,
+    "name": "LastPass",
+    "url": "https://lastpass.com",
+    "category": "security",
+    "subcategory": "Password Managers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 268,
+    "name": "Bitwarden",
+    "url": "https://bitwarden.com",
+    "category": "security",
+    "subcategory": "Password Managers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 269,
+    "name": "Keeper",
+    "url": "https://keepersecurity.com",
+    "category": "security",
+    "subcategory": "Password Managers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": 270,
+    "name": "Dashlane",
+    "url": "https://dashlane.com",
+    "category": "security",
+    "subcategory": "Password Managers",
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "name": "ChatGPT",
+    "url": "https://chat.openai.com",
+    "category": "ai-chat",
+    "subcategory": "AI Chat",
+    "id": 271,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Claude",
+    "url": "https://claude.ai",
+    "category": "ai-chat",
+    "subcategory": "AI Chat",
+    "id": 272,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Gemini",
+    "url": "https://gemini.google.com",
+    "category": "ai-chat",
+    "subcategory": "AI Chat",
+    "id": 273,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Grok",
+    "url": "https://grok.x.ai",
+    "category": "ai-chat",
+    "subcategory": "AI Chat",
+    "id": 274,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "category": "ai-chat",
+    "subcategory": "AI Chat",
+    "id": 275,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Le Chat",
+    "url": "https://chat.mistral.ai",
+    "category": "ai-chat",
+    "subcategory": "AI Chat",
+    "id": 276,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Claude Code",
+    "url": "https://claude.ai/code",
+    "category": "ai-coding",
+    "subcategory": "AI Coding",
+    "id": 277,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Codex",
+    "url": "https://openai.com/blog/openai-codex",
+    "category": "ai-coding",
+    "subcategory": "AI Coding",
+    "id": 278,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Cursor",
+    "url": "https://cursor.sh",
+    "category": "ai-coding",
+    "subcategory": "AI Coding",
+    "id": 279,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Windsurf",
+    "url": "https://codeium.com/windsurf",
+    "category": "ai-coding",
+    "subcategory": "AI Coding",
+    "id": 280,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Jules",
+    "url": "https://jules.ai",
+    "category": "ai-coding",
+    "subcategory": "AI Coding",
+    "id": 281,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Higgsfield AI",
+    "url": "https://higgsfield.ai/",
+    "category": "ai-design",
+    "subcategory": "AI Design",
+    "id": 282,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Canva AI",
+    "url": "https://www.canva.com/ai-image-generator/",
+    "category": "ai-design",
+    "subcategory": "AI Design",
+    "id": 283,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Figma AI",
+    "url": "https://www.figma.com/ai/",
+    "category": "ai-design",
+    "subcategory": "AI Design",
+    "id": 284,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Whisk",
+    "url": "https://labs.google/whisk",
+    "category": "ai-design",
+    "subcategory": "AI Design",
+    "id": 285,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Adobe Firefly",
+    "url": "https://firefly.adobe.com/",
+    "category": "ai-design",
+    "subcategory": "AI Design",
+    "id": 286,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Runway",
+    "url": "https://runwayml.com/",
+    "category": "ai-video",
+    "subcategory": "AI Video",
+    "id": 287,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Pika",
+    "url": "https://pika.art/",
+    "category": "ai-video",
+    "subcategory": "AI Video",
+    "id": 288,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Luma AI",
+    "url": "https://lumalabs.ai/",
+    "category": "ai-video",
+    "subcategory": "AI Video",
+    "id": 289,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Kling AI",
+    "url": "https://kling.ai/",
+    "category": "ai-video",
+    "subcategory": "AI Video",
+    "id": 290,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Hailuo AI",
+    "url": "https://hailuo.ai/",
+    "category": "ai-video",
+    "subcategory": "AI Video",
+    "id": 291,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "NotebookLM",
+    "url": "https://notebooklm.google.com/",
+    "category": "ai-research",
+    "subcategory": "AI Research",
+    "id": 292,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Perplexity Deep Research",
+    "url": "https://www.perplexity.ai/",
+    "category": "ai-research",
+    "subcategory": "AI Research",
+    "id": 293,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Elicit",
+    "url": "https://elicit.com/",
+    "category": "ai-research",
+    "subcategory": "AI Research",
+    "id": 294,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "OpenHands",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "category": "ai-agents",
+    "subcategory": "AI Agents",
+    "id": 295,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Roo Code",
+    "url": "https://roocode.com",
+    "category": "ai-agents",
+    "subcategory": "AI Agents",
+    "id": 296,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Cline",
+    "url": "https://cline.bot",
+    "category": "ai-agents",
+    "subcategory": "AI Agents",
+    "id": 297,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Replit Agent",
+    "url": "https://replit.com",
+    "category": "ai-agents",
+    "subcategory": "AI Agents",
+    "id": 298,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Devin",
+    "url": "https://devin.ai",
+    "category": "ai-agents",
+    "subcategory": "AI Agents",
+    "id": 299,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "Manus",
+    "url": "https://manus.ai",
+    "category": "ai-agents",
+    "subcategory": "AI Agents",
+    "id": 300,
+    "githubUrl": "",
+    "description": "",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "name": "NotebookLM",
+    "url": "https://notebooklm.google.com/",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 301,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Jules",
+    "url": "https://jules.ai",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 302,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Whisk",
+    "url": "https://labs.google/whisk",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 303,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Opal",
+    "url": "https://labs.google/opal",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 304,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Flow",
+    "url": "https://labs.google/flow",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 305,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "AI Studio",
+    "url": "https://aistudio.google.com",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 306,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Learn About",
+    "url": "https://labs.google/learnabout",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 307,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Illuminate",
+    "url": "https://illuminate.google.com",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 308,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "ImageFX",
+    "url": "https://labs.google/imagefx",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 309,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "MusicFX",
+    "url": "https://labs.google/musicfx",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 310,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Veo",
+    "url": "https://labs.google/veo",
+    "category": "google-labs",
+    "subcategory": "Google Labs Hub",
+    "id": 311,
+    "githubUrl": "",
+    "description": "",
+    "tags": []
+  },
+  {
+    "name": "Cursor",
+    "url": "https://cursor.sh",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "The AI-first Code Editor.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 312
+  },
+  {
+    "name": "Windsurf",
+    "url": "https://codeium.com/windsurf",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "AI-powered IDE by Codeium.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 313
+  },
+  {
+    "name": "Claude Code",
+    "url": "https://claude.ai/code",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "Coding assistant powered by Claude.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 314
+  },
+  {
+    "name": "Codex",
+    "url": "https://openai.com/blog/openai-codex",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "AI system that translates natural language to code.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 315
+  },
+  {
+    "name": "Jules",
+    "url": "https://jules.ai",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "Agentic AI coding assistant.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 316
+  },
+  {
+    "name": "Roo Code",
+    "url": "https://roocode.com",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "https://github.com/RooVetGit/Roo-Code",
+    "description": "Open source AI coding agent.",
+    "tags": [
+      "ai",
+      "development",
+      "open-source"
+    ],
+    "id": 317
+  },
+  {
+    "name": "Cline",
+    "url": "https://cline.bot",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "https://github.com/cline/cline",
+    "description": "AI assistant that can use your CLI and Editor.",
+    "tags": [
+      "ai",
+      "development",
+      "open-source"
+    ],
+    "id": 318
+  },
+  {
+    "name": "OpenHands",
+    "url": "https://github.com/All-Hands-AI/OpenHands",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "https://github.com/All-Hands-AI/OpenHands",
+    "description": "Open-source platform for AI software developers.",
+    "tags": [
+      "ai",
+      "development",
+      "open-source"
+    ],
+    "id": 319
+  },
+  {
+    "name": "Replit Agent",
+    "url": "https://replit.com",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "AI coding agent within the Replit IDE.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 320
+  },
+  {
+    "name": "Devin",
+    "url": "https://devin.ai",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "First autonomous AI software engineer.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 321
+  },
+  {
+    "name": "Manus",
+    "url": "https://manus.ai",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "",
+    "description": "AI coding assistant.",
+    "tags": [
+      "ai",
+      "development"
+    ],
+    "id": 322
+  },
+  {
+    "name": "Antigravity",
+    "url": "https://github.com/google/antigravity",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "https://github.com/google/antigravity",
+    "description": "Advanced agentic IDE by Google.",
+    "tags": [
+      "ai",
+      "development",
+      "open-source"
+    ],
+    "id": 323
+  },
+  {
+    "name": "Zed AI",
+    "url": "https://zed.dev",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "https://github.com/zed-industries/zed",
+    "description": "High-performance, multiplayer code editor.",
+    "tags": [
+      "ai",
+      "development",
+      "open-source"
+    ],
+    "id": 324
+  },
+  {
+    "name": "Continue.dev",
+    "url": "https://continue.dev",
+    "category": "agentic-ides",
+    "subcategory": "Agentic IDEs",
+    "githubUrl": "https://github.com/continuedev/continue",
+    "description": "Open-source AI code assistant inside your IDE.",
+    "tags": [
+      "ai",
+      "development",
+      "open-source"
+    ],
+    "id": 325
+  },
+  {
+    "name": "IntelliJ IDEA",
+    "url": "https://www.jetbrains.com/idea/",
+    "category": "dev",
+    "subcategory": "IDEs",
+    "githubUrl": "https://github.com/JetBrains/intellij-community",
+    "description": "Leading Java and Kotlin IDE.",
+    "tags": [
+      "development",
+      "open-source"
+    ],
+    "id": 326
+  },
+  {
+    "name": "WebStorm",
+    "url": "https://www.jetbrains.com/webstorm/",
+    "category": "dev",
+    "subcategory": "IDEs",
+    "githubUrl": "",
+    "description": "The smartest JavaScript IDE.",
+    "tags": [
+      "development"
+    ],
+    "id": 327
+  },
+  {
+    "name": "PyCharm",
+    "url": "https://www.jetbrains.com/pycharm/",
+    "category": "dev",
+    "subcategory": "IDEs",
+    "githubUrl": "https://github.com/JetBrains/intellij-community",
+    "description": "Python IDE for professional developers.",
+    "tags": [
+      "development"
+    ],
+    "id": 328
+  },
+  {
+    "name": "Goland",
+    "url": "https://www.jetbrains.com/go/",
+    "category": "dev",
+    "subcategory": "IDEs",
+    "githubUrl": "",
+    "description": "Capable and Ergonomic Go IDE.",
+    "tags": [
+      "development"
+    ],
+    "id": 329
+  },
+  {
+    "name": "Rider",
+    "url": "https://www.jetbrains.com/rider/",
+    "category": "dev",
+    "subcategory": "IDEs",
+    "githubUrl": "",
+    "description": "Cross-platform .NET IDE.",
+    "tags": [
+      "development"
+    ],
+    "id": 330
+  },
+  {
+    "name": "CLion",
+    "url": "https://www.jetbrains.com/clion/",
+    "category": "dev",
+    "subcategory": "IDEs",
+    "githubUrl": "",
+    "description": "A cross-platform IDE for C and C++.",
+    "tags": [
+      "development"
+    ],
+    "id": 331
+  },
+  {
+    "name": "Supabase",
+    "url": "https://supabase.com",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "https://github.com/supabase/supabase",
+    "description": "Open source Firebase alternative.",
+    "tags": [
+      "hosting",
+      "backend",
+      "open-source",
+      "linux"
+    ],
+    "id": 332
+  },
+  {
+    "name": "Firebase",
+    "url": "https://firebase.google.com",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "",
+    "description": "App development platform backed by Google.",
+    "tags": [
+      "hosting",
+      "backend",
+      "linux"
+    ],
+    "id": 333
+  },
+  {
+    "name": "Appwrite",
+    "url": "https://appwrite.io",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "https://github.com/appwrite/appwrite",
+    "description": "Open-source backend-as-a-service.",
+    "tags": [
+      "hosting",
+      "backend",
+      "open-source",
+      "linux"
+    ],
+    "id": 334
+  },
+  {
+    "name": "PocketBase",
+    "url": "https://pocketbase.io",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "https://github.com/pocketbase/pocketbase",
+    "description": "Open source backend in 1 file.",
+    "tags": [
+      "hosting",
+      "backend",
+      "open-source",
+      "linux"
+    ],
+    "id": 335
+  },
+  {
+    "name": "Convex",
+    "url": "https://www.convex.dev",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "https://github.com/get-convex/convex-rs",
+    "description": "The reactive backend for modern web apps.",
+    "tags": [
+      "hosting",
+      "backend",
+      "open-source",
+      "linux"
+    ],
+    "id": 336
+  },
+  {
+    "name": "Neon",
+    "url": "https://neon.tech",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "https://github.com/neondatabase/neon",
+    "description": "Serverless Postgres built for the cloud.",
+    "tags": [
+      "hosting",
+      "backend",
+      "open-source",
+      "linux"
+    ],
+    "id": 337
+  },
+  {
+    "name": "PlanetScale",
+    "url": "https://planetscale.com",
+    "category": "hosting",
+    "subcategory": "Backend Platforms",
+    "githubUrl": "",
+    "description": "Serverless MySQL platform.",
+    "tags": [
+      "hosting",
+      "backend",
+      "linux"
+    ],
+    "id": 338
+  },
+  {
+    "name": "Vercel",
+    "url": "https://vercel.com",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Frontend Cloud for developers.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 339
+  },
+  {
+    "name": "Netlify",
+    "url": "https://netlify.com",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Modern web development platform.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 340
+  },
+  {
+    "name": "Render",
+    "url": "https://render.com",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Unified cloud to build and run all your apps.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 341
+  },
+  {
+    "name": "Railway",
+    "url": "https://railway.app",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Infrastructure platform where you can provision infrastructure, develop with it locally, and deploy it to the cloud.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 342
+  },
+  {
+    "name": "Fly.io",
+    "url": "https://fly.io",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Run your full stack apps all over the world.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 343
+  },
+  {
+    "name": "Cloudflare Pages",
+    "url": "https://pages.cloudflare.com",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Fast, secure and free hosting for your JAMstack sites.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 344
+  },
+  {
+    "name": "GitHub Pages",
+    "url": "https://pages.github.com",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "",
+    "description": "Websites for you and your projects.",
+    "tags": [
+      "hosting",
+      "linux"
+    ],
+    "id": 345
+  },
+  {
+    "name": "Neocities",
+    "url": "https://neocities.org",
+    "category": "hosting",
+    "subcategory": "Hosting Platforms",
+    "githubUrl": "https://github.com/neocities/neocities",
+    "description": "Create your own free website.",
+    "tags": [
+      "hosting",
+      "open-source",
+      "linux"
+    ],
+    "id": 346
+  },
+  {
+    "name": "AWS",
+    "url": "https://aws.amazon.com",
+    "category": "hosting",
+    "subcategory": "Cloud Providers",
+    "githubUrl": "",
+    "description": "Amazon Web Services.",
+    "tags": [
+      "hosting",
+      "cloud",
+      "linux"
+    ],
+    "id": 347
+  },
+  {
+    "name": "Azure",
+    "url": "https://azure.microsoft.com",
+    "category": "hosting",
+    "subcategory": "Cloud Providers",
+    "githubUrl": "",
+    "description": "Microsoft Azure Cloud Computing.",
+    "tags": [
+      "hosting",
+      "cloud",
+      "linux"
+    ],
+    "id": 348
+  },
+  {
+    "name": "Google Cloud",
+    "url": "https://cloud.google.com",
+    "category": "hosting",
+    "subcategory": "Cloud Providers",
+    "githubUrl": "",
+    "description": "Google Cloud Platform.",
+    "tags": [
+      "hosting",
+      "cloud",
+      "linux"
+    ],
+    "id": 349
+  },
+  {
+    "name": "Oracle Cloud",
+    "url": "https://www.oracle.com/cloud",
+    "category": "hosting",
+    "subcategory": "Cloud Providers",
+    "githubUrl": "",
+    "description": "Oracle Cloud Infrastructure.",
+    "tags": [
+      "hosting",
+      "cloud",
+      "linux"
+    ],
+    "id": 350
+  },
+  {
+    "name": "DigitalOcean",
+    "url": "https://www.digitalocean.com",
+    "category": "hosting",
+    "subcategory": "Cloud Providers",
+    "githubUrl": "",
+    "description": "Cloud hosting for developers.",
+    "tags": [
+      "hosting",
+      "cloud",
+      "linux"
+    ],
+    "id": 351
+  },
+  {
+    "name": "Windows 11",
+    "url": "https://www.microsoft.com/windows/windows-11",
+    "category": "os",
+    "subcategory": "Windows",
+    "githubUrl": "",
+    "description": "The latest Windows OS.",
+    "tags": [
+      "os",
+      "downloads",
+      "linux"
+    ],
+    "id": 352
+  },
+  {
+    "name": "Windows 10",
+    "url": "https://www.microsoft.com/windows/windows-10",
+    "category": "os",
+    "subcategory": "Windows",
+    "githubUrl": "",
+    "description": "Windows 10 operating system.",
+    "tags": [
+      "os",
+      "downloads",
+      "linux"
+    ],
+    "id": 353
+  },
+  {
+    "name": "Arch Linux",
+    "url": "https://archlinux.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://gitlab.archlinux.org/archlinux",
+    "description": "A lightweight and flexible Linux distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 354
+  },
+  {
+    "name": "EndeavourOS",
+    "url": "https://endeavouros.com",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/endeavouros-team",
+    "description": "A terminal-centric Arch-based distro.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 355
+  },
+  {
+    "name": "Garuda Linux",
+    "url": "https://garudalinux.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://gitlab.com/garuda-linux",
+    "description": "Performance-oriented Arch Linux based distro.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 356
+  },
+  {
+    "name": "Ubuntu",
+    "url": "https://ubuntu.com",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "Debian-based Linux operating system.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 357
+  },
+  {
+    "name": "Kubuntu",
+    "url": "https://kubuntu.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "Ubuntu with KDE Plasma desktop.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 358
+  },
+  {
+    "name": "Xubuntu",
+    "url": "https://xubuntu.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "Ubuntu with Xfce desktop.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 359
+  },
+  {
+    "name": "Linux Mint",
+    "url": "https://linuxmint.com",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/linuxmint",
+    "description": "Elegant and easy to use Linux distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 360
+  },
+  {
+    "name": "Fedora",
+    "url": "https://fedoraproject.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "Innovative, free, and open source Linux distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 361
+  },
+  {
+    "name": "Nobara",
+    "url": "https://nobaraproject.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "Modified Fedora Linux with user-friendly fixes.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 362
+  },
+  {
+    "name": "Pop!_OS",
+    "url": "https://pop.system76.com",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/pop-os",
+    "description": "Linux OS created for STEM and creative professionals.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 363
+  },
+  {
+    "name": "Kali Linux",
+    "url": "https://www.kali.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://gitlab.com/kalilinux",
+    "description": "Penetration Testing and Ethical Hacking Linux.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "security",
+      "downloads"
+    ],
+    "id": 364
+  },
+  {
+    "name": "Parrot OS",
+    "url": "https://parrotsec.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/ParrotSec",
+    "description": "Security and development focused Linux distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "security",
+      "downloads"
+    ],
+    "id": 365
+  },
+  {
+    "name": "Debian",
+    "url": "https://www.debian.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "The Universal Operating System.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 366
+  },
+  {
+    "name": "openSUSE",
+    "url": "https://www.opensuse.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/openSUSE",
+    "description": "Stable, easy to use and complete multi-purpose distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 367
+  },
+  {
+    "name": "Zorin OS",
+    "url": "https://zorin.com/os/",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/ZorinOS",
+    "description": "Alternative to Windows and macOS.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 368
+  },
+  {
+    "name": "MX Linux",
+    "url": "https://mxlinux.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "",
+    "description": "Midweight OS based on Debian stable.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 369
+  },
+  {
+    "name": "Manjaro",
+    "url": "https://manjaro.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://gitlab.manjaro.org",
+    "description": "Accessible Linux OS based on Arch.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 370
+  },
+  {
+    "name": "CachyOS",
+    "url": "https://cachyos.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/CachyOS",
+    "description": "Arch based Linux distribution optimized for desktop.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 371
+  },
+  {
+    "name": "Alpine Linux",
+    "url": "https://alpinelinux.org",
+    "category": "os",
+    "subcategory": "Linux Distributions",
+    "githubUrl": "https://github.com/alpinelinux",
+    "description": "Security-oriented, lightweight Linux distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 372
+  },
+  {
+    "name": "Bazzite",
+    "url": "https://bazzite.gg",
+    "category": "os",
+    "subcategory": "Immutable Linux",
+    "githubUrl": "https://github.com/ublue-os/bazzite",
+    "description": "Custom Fedora Silverblue based image optimized for gaming.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 373
+  },
+  {
+    "name": "Aurora",
+    "url": "https://getaurora.dev",
+    "category": "os",
+    "subcategory": "Immutable Linux",
+    "githubUrl": "https://github.com/ublue-os/aurora",
+    "description": "A Fedora Kinoite based immutable OS.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 374
+  },
+  {
+    "name": "Bluefin",
+    "url": "https://projectbluefin.io",
+    "category": "os",
+    "subcategory": "Immutable Linux",
+    "githubUrl": "https://github.com/ublue-os/bluefin",
+    "description": "An immutable desktop built for developers.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 375
+  },
+  {
+    "name": "ChromeOS Flex",
+    "url": "https://chromeenterprise.google/os/chromeosflex/",
+    "category": "os",
+    "subcategory": "Alternative Operating Systems",
+    "githubUrl": "",
+    "description": "Cloud-first OS for PCs and Macs.",
+    "tags": [
+      "os",
+      "downloads",
+      "linux"
+    ],
+    "id": 376
+  },
+  {
+    "name": "FydeOS",
+    "url": "https://fydeos.io",
+    "category": "os",
+    "subcategory": "Alternative Operating Systems",
+    "githubUrl": "https://github.com/FydeOS",
+    "description": "Cloud-driven OS built on Chromium OS.",
+    "tags": [
+      "os",
+      "downloads",
+      "linux"
+    ],
+    "id": 377
+  },
+  {
+    "name": "Ultramarine Linux",
+    "url": "https://ultramarine-linux.org",
+    "category": "os",
+    "subcategory": "Alternative Operating Systems",
+    "githubUrl": "https://github.com/Ultramarine-Linux",
+    "description": "A Fedora-based Linux distribution.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 378
+  },
+  {
+    "name": "Elementary OS",
+    "url": "https://elementary.io",
+    "category": "os",
+    "subcategory": "Alternative Operating Systems",
+    "githubUrl": "https://github.com/elementary",
+    "description": "The thoughtful, capable, and ethical replacement for Windows.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 379
+  },
+  {
+    "name": "Solus",
+    "url": "https://getsol.us",
+    "category": "os",
+    "subcategory": "Alternative Operating Systems",
+    "githubUrl": "https://github.com/getsolus",
+    "description": "Operating system designed for modern computing.",
+    "tags": [
+      "os",
+      "linux",
+      "open-source",
+      "downloads"
+    ],
+    "id": 380
+  },
+  {
+    "name": "btop",
+    "url": "https://github.com/aristocratos/btop",
+    "category": "cli-tools",
+    "subcategory": "System Monitoring",
+    "githubUrl": "https://github.com/aristocratos/btop",
+    "description": "A monitor of resources.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 381
+  },
+  {
+    "name": "htop",
+    "url": "https://htop.dev",
+    "category": "cli-tools",
+    "subcategory": "System Monitoring",
+    "githubUrl": "https://github.com/htop-dev/htop",
+    "description": "An interactive process viewer.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 382
+  },
+  {
+    "name": "bottom",
+    "url": "https://clementtsang.github.io/bottom/",
+    "category": "cli-tools",
+    "subcategory": "System Monitoring",
+    "githubUrl": "https://github.com/ClementTsang/bottom",
+    "description": "A cross-platform graphical process/system monitor.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 383
+  },
+  {
+    "name": "glances",
+    "url": "https://nicolargo.github.io/glances/",
+    "category": "cli-tools",
+    "subcategory": "System Monitoring",
+    "githubUrl": "https://github.com/nicolargo/glances",
+    "description": "Cross-platform system monitoring tool.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 384
+  },
+  {
+    "name": "Fastfetch",
+    "url": "https://github.com/fastfetch-cli/fastfetch",
+    "category": "cli-tools",
+    "subcategory": "System Information",
+    "githubUrl": "https://github.com/fastfetch-cli/fastfetch",
+    "description": "A neofetch-like tool written in C.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 385
+  },
+  {
+    "name": "Neofetch",
+    "url": "https://github.com/dylanaraps/neofetch",
+    "category": "cli-tools",
+    "subcategory": "System Information",
+    "githubUrl": "https://github.com/dylanaraps/neofetch",
+    "description": "A command-line system information tool.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 386
+  },
+  {
+    "name": "Screenfetch",
+    "url": "https://github.com/KittyKatt/screenFetch",
+    "category": "cli-tools",
+    "subcategory": "System Information",
+    "githubUrl": "https://github.com/KittyKatt/screenFetch",
+    "description": "Fetches system/theme info in terminal for Linux desktop screenshots.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 387
+  },
+  {
+    "name": "Hyfetch",
+    "url": "https://github.com/hykilpikonna/hyfetch",
+    "category": "cli-tools",
+    "subcategory": "System Information",
+    "githubUrl": "https://github.com/hykilpikonna/hyfetch",
+    "description": "neofetch with pride flags <3.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 388
+  },
+  {
+    "name": "Ranger",
+    "url": "https://github.com/ranger/ranger",
+    "category": "cli-tools",
+    "subcategory": "File Navigation",
+    "githubUrl": "https://github.com/ranger/ranger",
+    "description": "A VIM-inspired filemanager for the console.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 389
+  },
+  {
+    "name": "Yazi",
+    "url": "https://yazi-rs.github.io/",
+    "category": "cli-tools",
+    "subcategory": "File Navigation",
+    "githubUrl": "https://github.com/sxyazi/yazi",
+    "description": "Blazing fast terminal file manager.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 390
+  },
+  {
+    "name": "Midnight Commander",
+    "url": "https://midnight-commander.org/",
+    "category": "cli-tools",
+    "subcategory": "File Navigation",
+    "githubUrl": "https://github.com/MidnightCommander/mc",
+    "description": "Visual file manager.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 391
+  },
+  {
+    "name": "lf",
+    "url": "https://github.com/gokcehan/lf",
+    "category": "cli-tools",
+    "subcategory": "File Navigation",
+    "githubUrl": "https://github.com/gokcehan/lf",
+    "description": "Terminal file manager.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 392
+  },
+  {
+    "name": "fzf",
+    "url": "https://github.com/junegunn/fzf",
+    "category": "cli-tools",
+    "subcategory": "Search Tools",
+    "githubUrl": "https://github.com/junegunn/fzf",
+    "description": "A command-line fuzzy finder.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 393
+  },
+  {
+    "name": "ripgrep",
+    "url": "https://github.com/BurntSushi/ripgrep",
+    "category": "cli-tools",
+    "subcategory": "Search Tools",
+    "githubUrl": "https://github.com/BurntSushi/ripgrep",
+    "description": "Recursively searches directories for a regex pattern.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 394
+  },
+  {
+    "name": "fd",
+    "url": "https://github.com/sharkdp/fd",
+    "category": "cli-tools",
+    "subcategory": "Search Tools",
+    "githubUrl": "https://github.com/sharkdp/fd",
+    "description": "A simple, fast and user-friendly alternative to find.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 395
+  },
+  {
+    "name": "Starship",
+    "url": "https://starship.rs/",
+    "category": "cli-tools",
+    "subcategory": "Terminal Enhancements",
+    "githubUrl": "https://github.com/starship/starship",
+    "description": "The minimal, blazing-fast, and infinitely customizable prompt for any shell.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 396
+  },
+  {
+    "name": "Oh My Zsh",
+    "url": "https://ohmyz.sh/",
+    "category": "cli-tools",
+    "subcategory": "Terminal Enhancements",
+    "githubUrl": "https://github.com/ohmyzsh/ohmyzsh",
+    "description": "A delightful community-driven framework for managing your zsh configuration.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 397
+  },
+  {
+    "name": "Powerlevel10k",
+    "url": "https://github.com/romkatv/powerlevel10k",
+    "category": "cli-tools",
+    "subcategory": "Terminal Enhancements",
+    "githubUrl": "https://github.com/romkatv/powerlevel10k",
+    "description": "A theme for Zsh. It emphasizes speed, flexibility and out-of-the-box experience.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 398
+  },
+  {
+    "name": "zoxide",
+    "url": "https://github.com/ajeetdsouza/zoxide",
+    "category": "cli-tools",
+    "subcategory": "Terminal Enhancements",
+    "githubUrl": "https://github.com/ajeetdsouza/zoxide",
+    "description": "A smarter cd command.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 399
+  },
+  {
+    "name": "atuin",
+    "url": "https://atuin.sh/",
+    "category": "cli-tools",
+    "subcategory": "Terminal Enhancements",
+    "githubUrl": "https://github.com/atuinsh/atuin",
+    "description": "Magical shell history.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 400
+  },
+  {
+    "name": "Pacman",
+    "url": "https://wiki.archlinux.org/title/pacman",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "",
+    "description": "Package manager for Arch Linux.",
+    "tags": [
+      "linux",
+      "cli"
+    ],
+    "id": 401
+  },
+  {
+    "name": "Yay",
+    "url": "https://github.com/Jguer/yay",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "https://github.com/Jguer/yay",
+    "description": "Yet another Yogurt - An AUR Helper written in Go.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 402
+  },
+  {
+    "name": "Apt",
+    "url": "https://wiki.debian.org/Apt",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "",
+    "description": "Advanced Package Tool.",
+    "tags": [
+      "linux",
+      "cli"
+    ],
+    "id": 403
+  },
+  {
+    "name": "DNF",
+    "url": "https://rpm-software-management.github.io/dnf/",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "https://github.com/rpm-software-management/dnf5",
+    "description": "Dandified YUM, software package manager.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 404
+  },
+  {
+    "name": "Nix",
+    "url": "https://nixos.org/",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "https://github.com/NixOS/nix",
+    "description": "A powerful package manager for Linux and other Unix systems.",
+    "tags": [
+      "linux",
+      "open-source",
+      "cli"
+    ],
+    "id": 405
+  },
+  {
+    "name": "Homebrew",
+    "url": "https://brew.sh/",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "https://github.com/Homebrew/brew",
+    "description": "The Missing Package Manager for macOS (or Linux).",
+    "tags": [
+      "open-source",
+      "cli",
+      "linux"
+    ],
+    "id": 406
+  },
+  {
+    "name": "Winget",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "category": "cli-tools",
+    "subcategory": "Package Managers",
+    "githubUrl": "https://github.com/microsoft/winget-cli",
+    "description": "Windows Package Manager CLI.",
+    "tags": [
+      "cli",
+      "open-source",
+      "linux"
+    ],
+    "id": 407
+  },
+  {
+    "name": "TryHackMe",
+    "url": "https://tryhackme.com/",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "Learn cybersecurity through short, gamified real-world labs.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 408
+  },
+  {
+    "name": "Hack The Box",
+    "url": "https://www.hackthebox.com/",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "A massive hacking playground and infosec community.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 409
+  },
+  {
+    "name": "PortSwigger Academy",
+    "url": "https://portswigger.net/web-security",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "Free, online web security training from the creators of Burp Suite.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 410
+  },
+  {
+    "name": "OverTheWire",
+    "url": "https://overthewire.org/wargames/",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "Wargames for learning security concepts.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 411
+  },
+  {
+    "name": "PicoCTF",
+    "url": "https://picoctf.org/",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "Free computer security education program with original content built on a capture-the-flag framework.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 412
+  },
+  {
+    "name": "Root Me",
+    "url": "https://www.root-me.org/",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "Test and improve your knowledge in computer security and hacking.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 413
+  },
+  {
+    "name": "CyberDefenders",
+    "url": "https://cyberdefenders.org/",
+    "category": "cybersecurity",
+    "subcategory": "Learning Platforms",
+    "githubUrl": "",
+    "description": "Blue team training platform.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 414
+  },
+  {
+    "name": "DVWA",
+    "url": "https://dvwa.co.uk/",
+    "category": "cybersecurity",
+    "subcategory": "Practice Environments",
+    "githubUrl": "https://github.com/digininja/DVWA",
+    "description": "Damn Vulnerable Web App.",
+    "tags": [
+      "security",
+      "learning",
+      "open-source"
+    ],
+    "id": 415
+  },
+  {
+    "name": "OWASP Juice Shop",
+    "url": "https://owasp.org/www-project-juice-shop/",
+    "category": "cybersecurity",
+    "subcategory": "Practice Environments",
+    "githubUrl": "https://github.com/juice-shop/juice-shop",
+    "description": "Probably the most modern and sophisticated insecure web application.",
+    "tags": [
+      "security",
+      "learning",
+      "open-source"
+    ],
+    "id": 416
+  },
+  {
+    "name": "Metasploitable",
+    "url": "https://sourceforge.net/projects/metasploitable/",
+    "category": "cybersecurity",
+    "subcategory": "Practice Environments",
+    "githubUrl": "",
+    "description": "Intentionally vulnerable Linux virtual machine.",
+    "tags": [
+      "security",
+      "learning"
+    ],
+    "id": 417
+  },
+  {
+    "name": "WebGoat",
+    "url": "https://owasp.org/www-project-webgoat/",
+    "category": "cybersecurity",
+    "subcategory": "Practice Environments",
+    "githubUrl": "https://github.com/WebGoat/WebGoat",
+    "description": "A deliberately insecure web application maintained by OWASP.",
+    "tags": [
+      "security",
+      "learning",
+      "open-source"
+    ],
+    "id": 418
+  },
+  {
+    "name": "Damn Vulnerable Node Application",
+    "url": "https://github.com/appsecco/dvna",
+    "category": "cybersecurity",
+    "subcategory": "Practice Environments",
+    "githubUrl": "https://github.com/appsecco/dvna",
+    "description": "Damn Vulnerable NodeJS Application.",
+    "tags": [
+      "security",
+      "learning",
+      "open-source"
+    ],
+    "id": 419
+  },
+  {
+    "name": "HackerOne",
+    "url": "https://www.hackerone.com/",
+    "category": "cybersecurity",
+    "subcategory": "Bug Bounty Platforms",
+    "githubUrl": "",
+    "description": "The leading platform for security hackers to connect with organizations.",
+    "tags": [
+      "security",
+      "bug-bounty"
+    ],
+    "id": 420
+  },
+  {
+    "name": "Bugcrowd",
+    "url": "https://www.bugcrowd.com/",
+    "category": "cybersecurity",
+    "subcategory": "Bug Bounty Platforms",
+    "githubUrl": "",
+    "description": "Multi-solution crowdsourced cybersecurity platform.",
+    "tags": [
+      "security",
+      "bug-bounty"
+    ],
+    "id": 421
+  },
+  {
+    "name": "Intigriti",
+    "url": "https://www.intigriti.com/",
+    "category": "cybersecurity",
+    "subcategory": "Bug Bounty Platforms",
+    "githubUrl": "",
+    "description": "Europe's #1 ethical hacking and bug bounty platform.",
+    "tags": [
+      "security",
+      "bug-bounty"
+    ],
+    "id": 422
+  },
+  {
+    "name": "Sherlock",
+    "url": "https://sherlock-project.github.io/",
+    "category": "cybersecurity",
+    "subcategory": "OSINT Resources",
+    "githubUrl": "https://github.com/sherlock-project/sherlock",
+    "description": "Hunt down social media accounts by username across social networks.",
+    "tags": [
+      "security",
+      "osint",
+      "open-source"
+    ],
+    "id": 423
+  },
+  {
+    "name": "Maltego",
+    "url": "https://www.maltego.com/",
+    "category": "cybersecurity",
+    "subcategory": "OSINT Resources",
+    "githubUrl": "",
+    "description": "Comprehensive tool for graphical link analyses.",
+    "tags": [
+      "security",
+      "osint"
+    ],
+    "id": 424
+  },
+  {
+    "name": "SpiderFoot",
+    "url": "https://www.spiderfoot.net/",
+    "category": "cybersecurity",
+    "subcategory": "OSINT Resources",
+    "githubUrl": "https://github.com/smicallef/spiderfoot",
+    "description": "Open source intelligence automation tool.",
+    "tags": [
+      "security",
+      "osint",
+      "open-source"
+    ],
+    "id": 425
+  },
+  {
+    "name": "React Bits",
+    "url": "https://reactbits.dev/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/DavidHDev/react-bits",
+    "description": "An animated React UI library.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 426
+  },
+  {
+    "name": "Magic UI",
+    "url": "https://magicui.design/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/magicuidesign/magicui",
+    "description": "UI library for React with beautifully designed components.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 427
+  },
+  {
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/aceternity/ui",
+    "description": "Copy paste the most trending components.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 428
+  },
+  {
+    "name": "Shadcn/UI",
+    "url": "https://ui.shadcn.com/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/shadcn-ui/ui",
+    "description": "Beautifully designed components that you can copy and paste into your apps.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 429
+  },
+  {
+    "name": "Origin UI",
+    "url": "https://originui.com/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/origin-space/originui",
+    "description": "Beautifully crafted components.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 430
+  },
+  {
+    "name": "Tremor",
+    "url": "https://tremor.so/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/tremorlabs/tremor",
+    "description": "The React library to build dashboards fast.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 431
+  },
+  {
+    "name": "Mantine",
+    "url": "https://mantine.dev/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/mantinedev/mantine",
+    "description": "A fully featured React components library.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 432
+  },
+  {
+    "name": "Chakra UI",
+    "url": "https://chakra-ui.com/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/chakra-ui/chakra-ui",
+    "description": "Simple, Modular & Accessible UI Components for your React Applications.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 433
+  },
+  {
+    "name": "Material UI",
+    "url": "https://mui.com/",
+    "category": "component-libs",
+    "subcategory": "React",
+    "githubUrl": "https://github.com/mui/material-ui",
+    "description": "Move faster with intuitive React UI tools.",
+    "tags": [
+      "development",
+      "react",
+      "open-source"
+    ],
+    "id": 434
+  },
+  {
+    "name": "VueBits",
+    "url": "https://vuebits.dev/",
+    "category": "component-libs",
+    "subcategory": "Vue",
+    "githubUrl": "",
+    "description": "Vue components.",
+    "tags": [
+      "development",
+      "vue",
+      "open-source"
+    ],
+    "id": 435
+  },
+  {
+    "name": "Vuetify",
+    "url": "https://vuetifyjs.com/",
+    "category": "component-libs",
+    "subcategory": "Vue",
+    "githubUrl": "https://github.com/vuetifyjs/vuetify",
+    "description": "A Material Design Framework for Vue.js.",
+    "tags": [
+      "development",
+      "vue",
+      "open-source"
+    ],
+    "id": 436
+  },
+  {
+    "name": "PrimeVue",
+    "url": "https://primevue.org/",
+    "category": "component-libs",
+    "subcategory": "Vue",
+    "githubUrl": "https://github.com/primefaces/primevue",
+    "description": "The most complete UI Component Library for Vue.",
+    "tags": [
+      "development",
+      "vue",
+      "open-source"
+    ],
+    "id": 437
+  },
+  {
+    "name": "Quasar",
+    "url": "https://quasar.dev/",
+    "category": "component-libs",
+    "subcategory": "Vue",
+    "githubUrl": "https://github.com/quasarframework/quasar",
+    "description": "Build high-performance VueJS user interfaces in record time.",
+    "tags": [
+      "development",
+      "vue",
+      "open-source"
+    ],
+    "id": 438
+  },
+  {
+    "name": "Skeleton UI",
+    "url": "https://www.skeleton.dev/",
+    "category": "component-libs",
+    "subcategory": "Svelte",
+    "githubUrl": "https://github.com/skeletonlabs/skeleton",
+    "description": "UI toolkit for Svelte.",
+    "tags": [
+      "development",
+      "svelte",
+      "open-source"
+    ],
+    "id": 439
+  },
+  {
+    "name": "Flowbite Svelte",
+    "url": "https://flowbite-svelte.com/",
+    "category": "component-libs",
+    "subcategory": "Svelte",
+    "githubUrl": "https://github.com/themesberg/flowbite-svelte",
+    "description": "Official Svelte components built for Flowbite.",
+    "tags": [
+      "development",
+      "svelte",
+      "open-source"
+    ],
+    "id": 440
+  },
+  {
+    "name": "Angular Material",
+    "url": "https://material.angular.io/",
+    "category": "component-libs",
+    "subcategory": "Angular",
+    "githubUrl": "https://github.com/angular/components",
+    "description": "Material Design UI components for Angular applications.",
+    "tags": [
+      "development",
+      "angular",
+      "open-source"
+    ],
+    "id": 441
+  },
+  {
+    "name": "PrimeNG",
+    "url": "https://primeng.org/",
+    "category": "component-libs",
+    "subcategory": "Angular",
+    "githubUrl": "https://github.com/primefaces/primeng",
+    "description": "The most complete UI Component Library for Angular.",
+    "tags": [
+      "development",
+      "angular",
+      "open-source"
+    ],
+    "id": 442
+  },
+  {
+    "name": "Motion",
+    "url": "https://motion.dev/",
+    "category": "component-libs",
+    "subcategory": "Animations",
+    "githubUrl": "https://github.com/motiondivision/motion",
+    "description": "The modern animation library.",
+    "tags": [
+      "development",
+      "animations",
+      "open-source"
+    ],
+    "id": 443
+  },
+  {
+    "name": "GSAP",
+    "url": "https://gsap.com/",
+    "category": "component-libs",
+    "subcategory": "Animations",
+    "githubUrl": "https://github.com/greensock/GSAP",
+    "description": "Professional-grade JavaScript animation for the modern web.",
+    "tags": [
+      "development",
+      "animations"
+    ],
+    "id": 444
+  },
+  {
+    "name": "Anime.js",
+    "url": "https://animejs.com/",
+    "category": "component-libs",
+    "subcategory": "Animations",
+    "githubUrl": "https://github.com/juliangarnier/anime",
+    "description": "A lightweight JavaScript animation library.",
+    "tags": [
+      "development",
+      "animations",
+      "open-source"
+    ],
+    "id": 445
+  },
+  {
+    "name": "React Spring",
+    "url": "https://react-spring.dev/",
+    "category": "component-libs",
+    "subcategory": "Animations",
+    "githubUrl": "https://github.com/pmndrs/react-spring",
+    "description": "Bring your components to life with simple spring animation primitives.",
+    "tags": [
+      "development",
+      "animations",
+      "open-source"
+    ],
+    "id": 446
+  },
+  {
+    "name": "GitHub Trending",
+    "url": "https://github.com/trending",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "See what the GitHub community is most excited about.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 447
+  },
+  {
+    "name": "GitHub Explore",
+    "url": "https://github.com/explore",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "Find open source projects on GitHub.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 448
+  },
+  {
+    "name": "Awesome Lists",
+    "url": "https://github.com/sindresorhus/awesome",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "https://github.com/sindresorhus/awesome",
+    "description": "Awesome lists about all kinds of interesting topics.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 449
+  },
+  {
+    "name": "AlternativeTo",
+    "url": "https://alternativeto.net/",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "Crowdsourced software recommendations.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 450
+  },
+  {
+    "name": "OpenAlternative",
+    "url": "https://openalternative.co/",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "Discover open source alternatives to popular software.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 451
+  },
+  {
+    "name": "LibHunt",
+    "url": "https://www.libhunt.com/",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "Discover awesome open-source projects.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 452
+  },
+  {
+    "name": "Product Hunt",
+    "url": "https://www.producthunt.com/",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "The best new products, every day.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 453
+  },
+  {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/",
+    "category": "open-source-discovery",
+    "subcategory": "Open Source Discovery",
+    "githubUrl": "",
+    "description": "Social news website focusing on computer science and entrepreneurship.",
+    "tags": [
+      "open-source"
+    ],
+    "id": 454
+  },
+  {
+    "name": "PostgreSQL",
+    "url": "https://www.postgresql.org/",
+    "category": "databases",
+    "subcategory": "SQL",
+    "githubUrl": "https://github.com/postgres/postgres",
+    "description": "The World's Most Advanced Open Source Relational Database.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 455
+  },
+  {
+    "name": "MySQL",
+    "url": "https://www.mysql.com/",
+    "category": "databases",
+    "subcategory": "SQL",
+    "githubUrl": "https://github.com/mysql/mysql-server",
+    "description": "The world's most popular open source database.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 456
+  },
+  {
+    "name": "MariaDB",
+    "url": "https://mariadb.org/",
+    "category": "databases",
+    "subcategory": "SQL",
+    "githubUrl": "https://github.com/MariaDB/server",
+    "description": "One of the most popular open source relational databases.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 457
+  },
+  {
+    "name": "SQLite",
+    "url": "https://www.sqlite.org/",
+    "category": "databases",
+    "subcategory": "SQL",
+    "githubUrl": "https://github.com/sqlite/sqlite",
+    "description": "C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 458
+  },
+  {
+    "name": "MongoDB",
+    "url": "https://www.mongodb.com/",
+    "category": "databases",
+    "subcategory": "NoSQL",
+    "githubUrl": "https://github.com/mongodb/mongo",
+    "description": "The developer data platform.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 459
+  },
+  {
+    "name": "Redis",
+    "url": "https://redis.io/",
+    "category": "databases",
+    "subcategory": "NoSQL",
+    "githubUrl": "https://github.com/redis/redis",
+    "description": "The open source, in-memory data store used by millions of developers.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 460
+  },
+  {
+    "name": "CouchDB",
+    "url": "https://couchdb.apache.org/",
+    "category": "databases",
+    "subcategory": "NoSQL",
+    "githubUrl": "https://github.com/apache/couchdb",
+    "description": "Seamless multi-master sync, that scales from Big Data to Mobile.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 461
+  },
+  {
+    "name": "Turso",
+    "url": "https://turso.tech/",
+    "category": "databases",
+    "subcategory": "Modern Database Platforms",
+    "githubUrl": "https://github.com/tursodatabase/libsql",
+    "description": "SQLite for Production.",
+    "tags": [
+      "database",
+      "open-source"
+    ],
+    "id": 462
+  },
+  {
+    "name": "Supabase (DB)",
+    "url": "https://supabase.com",
+    "category": "databases",
+    "subcategory": "Modern Database Platforms",
+    "githubUrl": "https://github.com/supabase/supabase",
+    "description": "Open source Firebase alternative.",
+    "tags": [
+      "database",
+      "hosting",
+      "open-source"
+    ],
+    "id": 463
+  },
+  {
+    "name": "Neon (DB)",
+    "url": "https://neon.tech",
+    "category": "databases",
+    "subcategory": "Modern Database Platforms",
+    "githubUrl": "https://github.com/neondatabase/neon",
+    "description": "Serverless Postgres built for the cloud.",
+    "tags": [
+      "database",
+      "hosting",
+      "open-source"
+    ],
+    "id": 464
+  },
+  {
+    "name": "PlanetScale (DB)",
+    "url": "https://planetscale.com",
+    "category": "databases",
+    "subcategory": "Modern Database Platforms",
+    "githubUrl": "",
+    "description": "Serverless MySQL platform.",
+    "tags": [
+      "database",
+      "hosting"
+    ],
+    "id": 465
+  },
+  {
+    "name": "Python 3.14",
+    "url": "https://www.python.org/downloads/",
+    "category": "downloads",
+    "subcategory": "Programming Languages",
+    "githubUrl": "https://github.com/python/cpython",
+    "description": "Python 3.14 download.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 466
+  },
+  {
+    "name": "Python 3.13",
+    "url": "https://www.python.org/downloads/release/python-3130/",
+    "category": "downloads",
+    "subcategory": "Programming Languages",
+    "githubUrl": "https://github.com/python/cpython",
+    "description": "Python 3.13 download.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 467
+  },
+  {
+    "name": "pip",
+    "url": "https://pypi.org/project/pip/",
+    "category": "downloads",
+    "subcategory": "Programming Languages",
+    "githubUrl": "https://github.com/pypa/pip",
+    "description": "The PyPA recommended tool for installing Python packages.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 468
+  },
+  {
+    "name": "JDK 21",
+    "url": "https://jdk.java.net/21/",
+    "category": "downloads",
+    "subcategory": "Programming Languages",
+    "githubUrl": "",
+    "description": "Java Development Kit 21.",
+    "tags": [
+      "downloads",
+      "development"
+    ],
+    "id": 469
+  },
+  {
+    "name": "JDK 24",
+    "url": "https://jdk.java.net/24/",
+    "category": "downloads",
+    "subcategory": "Programming Languages",
+    "githubUrl": "",
+    "description": "Java Development Kit 24.",
+    "tags": [
+      "downloads",
+      "development"
+    ],
+    "id": 470
+  },
+  {
+    "name": "Node.js LTS",
+    "url": "https://nodejs.org/en/download/",
+    "category": "downloads",
+    "subcategory": "JavaScript Runtime",
+    "githubUrl": "https://github.com/nodejs/node",
+    "description": "Node.js runtime.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 471
+  },
+  {
+    "name": "Bun",
+    "url": "https://bun.sh/",
+    "category": "downloads",
+    "subcategory": "JavaScript Runtime",
+    "githubUrl": "https://github.com/oven-sh/bun",
+    "description": "A fast all-in-one JavaScript runtime.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 472
+  },
+  {
+    "name": "Deno",
+    "url": "https://deno.com/",
+    "category": "downloads",
+    "subcategory": "JavaScript Runtime",
+    "githubUrl": "https://github.com/denoland/deno",
+    "description": "A modern runtime for JavaScript and TypeScript.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 473
+  },
+  {
+    "name": "GCC",
+    "url": "https://gcc.gnu.org/",
+    "category": "downloads",
+    "subcategory": "C/C++",
+    "githubUrl": "https://github.com/gcc-mirror/gcc",
+    "description": "GNU Compiler Collection.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 474
+  },
+  {
+    "name": "LLVM",
+    "url": "https://llvm.org/",
+    "category": "downloads",
+    "subcategory": "C/C++",
+    "githubUrl": "https://github.com/llvm/llvm-project",
+    "description": "The LLVM Compiler Infrastructure.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 475
+  },
+  {
+    "name": "Clang",
+    "url": "https://clang.llvm.org/",
+    "category": "downloads",
+    "subcategory": "C/C++",
+    "githubUrl": "https://github.com/llvm/llvm-project",
+    "description": "A C language family frontend for LLVM.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 476
+  },
+  {
+    "name": "MinGW",
+    "url": "https://www.mingw-w64.org/",
+    "category": "downloads",
+    "subcategory": "C/C++",
+    "githubUrl": "",
+    "description": "Minimalist GNU for Windows.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 477
+  },
+  {
+    "name": ".NET SDK",
+    "url": "https://dotnet.microsoft.com/download",
+    "category": "downloads",
+    "subcategory": "C#",
+    "githubUrl": "https://github.com/dotnet/sdk",
+    "description": "Developer platform for building all your apps.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 478
+  },
+  {
+    "name": "Golang",
+    "url": "https://go.dev/dl/",
+    "category": "downloads",
+    "subcategory": "Go",
+    "githubUrl": "https://github.com/golang/go",
+    "description": "Build simple, secure, scalable systems with Go.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 479
+  },
+  {
+    "name": "Rustup",
+    "url": "https://rustup.rs/",
+    "category": "downloads",
+    "subcategory": "Rust",
+    "githubUrl": "https://github.com/rust-lang/rustup",
+    "description": "The Rust toolchain installer.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 480
+  },
+  {
+    "name": "Dart SDK",
+    "url": "https://dart.dev/get-dart",
+    "category": "downloads",
+    "subcategory": "Dart",
+    "githubUrl": "https://github.com/dart-lang/sdk",
+    "description": "Client-optimized language for fast apps.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 481
+  },
+  {
+    "name": "Flutter SDK",
+    "url": "https://flutter.dev/docs/get-started/install",
+    "category": "downloads",
+    "subcategory": "Dart",
+    "githubUrl": "https://github.com/flutter/flutter",
+    "description": "Build apps for any screen.",
+    "tags": [
+      "downloads",
+      "open-source",
+      "development"
+    ],
+    "id": 482
+  },
+  {
+    "name": "Postman",
+    "url": "https://www.postman.com/",
+    "category": "developer-toolkit",
+    "subcategory": "API Tools",
+    "githubUrl": "",
+    "description": "API platform for building and using APIs.",
+    "tags": [
+      "development",
+      "api"
+    ],
+    "id": 483
+  },
+  {
+    "name": "Insomnia",
+    "url": "https://insomnia.rest/",
+    "category": "developer-toolkit",
+    "subcategory": "API Tools",
+    "githubUrl": "https://github.com/Kong/insomnia",
+    "description": "The open-source, cross-platform API client.",
+    "tags": [
+      "development",
+      "api",
+      "open-source"
+    ],
+    "id": 484
+  },
+  {
+    "name": "Bruno",
+    "url": "https://www.usebruno.com/",
+    "category": "developer-toolkit",
+    "subcategory": "API Tools",
+    "githubUrl": "https://github.com/usebruno/bruno",
+    "description": "Open-source IDE for exploring and testing APIs.",
+    "tags": [
+      "development",
+      "api",
+      "open-source"
+    ],
+    "id": 485
+  },
+  {
+    "name": "Hoppscotch",
+    "url": "https://hoppscotch.io/",
+    "category": "developer-toolkit",
+    "subcategory": "API Tools",
+    "githubUrl": "https://github.com/hoppscotch/hoppscotch",
+    "description": "Open source API development ecosystem.",
+    "tags": [
+      "development",
+      "api",
+      "open-source"
+    ],
+    "id": 486
+  },
+  {
+    "name": "DBeaver",
+    "url": "https://dbeaver.io/",
+    "category": "developer-toolkit",
+    "subcategory": "Databases",
+    "githubUrl": "https://github.com/dbeaver/dbeaver",
+    "description": "Free universal database tool and SQL client.",
+    "tags": [
+      "development",
+      "database",
+      "open-source"
+    ],
+    "id": 487
+  },
+  {
+    "name": "TablePlus",
+    "url": "https://tableplus.com/",
+    "category": "developer-toolkit",
+    "subcategory": "Databases",
+    "githubUrl": "",
+    "description": "Modern, native, and friendly GUI tool for relational databases.",
+    "tags": [
+      "development",
+      "database"
+    ],
+    "id": 488
+  },
+  {
+    "name": "Beekeeper Studio",
+    "url": "https://www.beekeeperstudio.io/",
+    "category": "developer-toolkit",
+    "subcategory": "Databases",
+    "githubUrl": "https://github.com/beekeeper-studio/beekeeper-studio",
+    "description": "Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and more.",
+    "tags": [
+      "development",
+      "database",
+      "open-source"
+    ],
+    "id": 489
+  },
+  {
+    "name": "Docker",
+    "url": "https://www.docker.com/",
+    "category": "developer-toolkit",
+    "subcategory": "Containers",
+    "githubUrl": "https://github.com/docker/cli",
+    "description": "Accelerate how you build, share, and run applications.",
+    "tags": [
+      "development",
+      "containers"
+    ],
+    "id": 490
+  },
+  {
+    "name": "Podman",
+    "url": "https://podman.io/",
+    "category": "developer-toolkit",
+    "subcategory": "Containers",
+    "githubUrl": "https://github.com/containers/podman",
+    "description": "A tool for managing OCI containers and pods.",
+    "tags": [
+      "development",
+      "containers",
+      "open-source"
+    ],
+    "id": 491
+  },
+  {
+    "name": "VirtualBox",
+    "url": "https://www.virtualbox.org/",
+    "category": "developer-toolkit",
+    "subcategory": "Virtualization",
+    "githubUrl": "",
+    "description": "Powerful x86 and AMD64/Intel64 virtualization product.",
+    "tags": [
+      "development",
+      "virtualization",
+      "open-source"
+    ],
+    "id": 492
+  },
+  {
+    "name": "VMware",
+    "url": "https://www.vmware.com/",
+    "category": "developer-toolkit",
+    "subcategory": "Virtualization",
+    "githubUrl": "",
+    "description": "Cloud computing and virtualization technology company.",
+    "tags": [
+      "development",
+      "virtualization"
+    ],
+    "id": 493
+  }
+]

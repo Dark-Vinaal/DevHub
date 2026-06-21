@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Dot files & logs
+.*
+!.gitignore
+*.log
+*.tsbuildinfo
+
+# Documentation / User Requested
+apps.md
