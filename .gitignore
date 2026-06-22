@@ -10,5 +10,5 @@ dist-ssr/
 *.log
 *.tsbuildinfo
 
-# Documentation / User Requested
+# Documentation 
 apps.md

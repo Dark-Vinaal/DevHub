@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import ToolCard from '../components/ToolCard';
 import FilterControls, { applyFilters, SortMode, FilterTag } from '../components/FilterControls';
+import { categoryMeta } from '../components/Sidebar';
 
 interface CategoryPageProps {
   tools: any[];
@@ -33,7 +34,24 @@ export default function CategoryPage({ tools }: CategoryPageProps) {
     );
   }
 
-  const displayName = category?.replace(/-/g, ' ') || '';
+  const displayName = category ? (categoryMeta[category]?.label || category.replace(/-/g, ' ')) : '';
+
+  const subcategoryOrder: Record<string, number> = {
+    'Windows': 1,
+    'Linux': 2,
+    'Alternative': 3,
+    'PC Game Stores': 1,
+    'Console Game Stores': 2,
+    'Other Game Platforms': 3,
+    'Browser Games (online)': 4,
+  };
+
+  const sortedGroupedTools = Object.entries(groupedTools).sort(([subA], [subB]) => {
+    const orderA = subcategoryOrder[subA] ?? 100;
+    const orderB = subcategoryOrder[subB] ?? 100;
+    if (orderA !== orderB) return orderA - orderB;
+    return subA.localeCompare(subB);
+  });
 
   return (
     <div className="animate-fade-in">
@@ -62,7 +80,7 @@ export default function CategoryPage({ tools }: CategoryPageProps) {
           No tools match your current filters.
         </div>
       ) : (
-        Object.entries(groupedTools).map(([subcategory, subTools]) => (
+        sortedGroupedTools.map(([subcategory, subTools]) => (
           <section key={subcategory} style={{ marginBottom: '3rem' }}>
             <h2 style={{ fontSize: '1.5rem', marginBottom: '1.5rem', color: 'var(--text-primary)' }}>
               {subcategory}

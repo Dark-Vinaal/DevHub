@@ -1,5 +1,5 @@
 import { NavLink, Link } from 'react-router-dom';
-import { Terminal, Shield, Globe, Cpu, Wrench, Image as ImageIcon, Box, Monitor, HardDrive, Bug, Component, Database, Download, Rocket, BookOpen, Gamepad2, Presentation, Clock, Cloud, Server, Layers, Sparkles } from 'lucide-react';
+import { Terminal, Shield, Globe, Cpu, Wrench, Image as ImageIcon, Box, HardDrive, Bug, Component, Download, BookOpen, Gamepad2, Presentation, Clock, Cloud, Layers, Sparkles } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 interface SidebarProps {
@@ -8,36 +8,27 @@ interface SidebarProps {
   tools: any[];
 }
 
-const categoryMeta: Record<string, { icon: React.ReactNode; label: string; order: number }> = {
-  'ai': { icon: <Cpu size={18} />, label: 'AI Hub', order: 1 },
-  'ai-chat': { icon: <Sparkles size={18} />, label: 'AI Chat', order: 2 },
-  'ai-coding': { icon: <Terminal size={18} />, label: 'AI Coding', order: 3 },
-  'ai-design': { icon: <ImageIcon size={18} />, label: 'AI Design', order: 4 },
-  'ai-video': { icon: <Monitor size={18} />, label: 'AI Video', order: 5 },
-  'ai-research': { icon: <BookOpen size={18} />, label: 'AI Research', order: 6 },
-  'ai-agents': { icon: <Rocket size={18} />, label: 'AI Agents', order: 7 },
-  'agentic-ides': { icon: <Layers size={18} />, label: 'Agentic IDEs', order: 8 },
-  'google-labs': { icon: <Sparkles size={18} />, label: 'Google Labs', order: 9 },
-  'dev': { icon: <Terminal size={18} />, label: 'Development', order: 10 },
-  'developer-toolkit': { icon: <Wrench size={18} />, label: 'Dev Toolkit', order: 11 },
-  'component-libs': { icon: <Component size={18} />, label: 'Components', order: 12 },
-  'hosting': { icon: <Server size={18} />, label: 'Hosting & Backend', order: 13 },
-  'cloud': { icon: <Cloud size={18} />, label: 'Cloud', order: 14 },
-  'databases': { icon: <Database size={18} />, label: 'Databases', order: 15 },
-  'os': { icon: <HardDrive size={18} />, label: 'Operating Systems', order: 16 },
-  'cli-tools': { icon: <Terminal size={18} />, label: 'Terminal & CLI', order: 17 },
-  'downloads': { icon: <Download size={18} />, label: 'Download Center', order: 18 },
-  'assets': { icon: <ImageIcon size={18} />, label: 'Assets', order: 19 },
-  'editing': { icon: <ImageIcon size={18} />, label: 'Editing', order: 20 },
-  'learning': { icon: <BookOpen size={18} />, label: 'Learning', order: 21 },
-  'open-source-discovery': { icon: <Globe size={18} />, label: 'Open Source', order: 22 },
-  'cybersecurity': { icon: <Bug size={18} />, label: 'Ethical Hacking', order: 23 },
-  'security': { icon: <Shield size={18} />, label: 'Security', order: 24 },
-  'productivity': { icon: <Clock size={18} />, label: 'Productivity', order: 25 },
-  'presentation': { icon: <Presentation size={18} />, label: 'Presentation', order: 26 },
-  'games': { icon: <Gamepad2 size={18} />, label: 'Games', order: 27 },
-  'onlinegame': { icon: <Gamepad2 size={18} />, label: 'Online Games', order: 28 },
-  'misc': { icon: <Box size={18} />, label: 'Miscellaneous', order: 29 },
+export const categoryMeta: Record<string, { icon: React.ReactNode; label: string; order: number }> = {
+  'ai-hub': { icon: <Sparkles size={18} />, label: 'AI Hub', order: 1 },
+  'ai-ml': { icon: <Cpu size={18} />, label: 'AI & ML', order: 2 },
+  'code-editors': { icon: <Layers size={18} />, label: 'Code Editors', order: 3 },
+  'programming-languages': { icon: <Download size={18} />, label: 'Programming Languages', order: 4 },
+  'dev': { icon: <Terminal size={18} />, label: 'Development', order: 5 },
+  'devops-cloud': { icon: <Cloud size={18} />, label: 'DevOps & Cloud', order: 6 },
+  'os': { icon: <HardDrive size={18} />, label: 'Operating Systems', order: 7 },
+  'cli-tools': { icon: <Terminal size={18} />, label: 'Terminal & CLI', order: 8 },
+  'microsoft': { icon: <Box size={18} />, label: 'Microsoft', order: 9 },
+  'google': { icon: <Sparkles size={18} />, label: 'Google', order: 10 },
+  'cybersecurity': { icon: <Bug size={18} />, label: 'Security & Ethical Hacking', order: 11 },
+  'editing': { icon: <ImageIcon size={18} />, label: 'Design & Content Creation', order: 12 },
+  'learning': { icon: <BookOpen size={18} />, label: 'Learning', order: 13 },
+  'assets-components': { icon: <Component size={18} />, label: 'Assets & Components', order: 14 },
+  'productivity': { icon: <Clock size={18} />, label: 'Productivity', order: 15 },
+  'games': { icon: <Gamepad2 size={18} />, label: 'Gaming', order: 16 },
+  'misc': { icon: <Box size={18} />, label: 'Utilities & Misc', order: 17 },
+  'presentation': { icon: <Presentation size={18} />, label: 'Presentation', order: 18 },
+  'security': { icon: <Shield size={18} />, label: 'Security', order: 19 },
+  'open-source-discovery': { icon: <Globe size={18} />, label: 'Open Source', order: 20 },
 };
 
 export default function Sidebar({ isOpen, tools }: SidebarProps) {

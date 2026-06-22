@@ -47,9 +47,29 @@ export default function Navbar({ toggleSidebar, openCommandPalette }: NavbarProp
             <Bookmark size={16} />
             <span>Bookmarks</span>
           </Link>
-          <a href="https://github.com" target="_blank" rel="noreferrer" className="btn-primary" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <Github size={16} />
-            <span>Contribute</span>
+          <a 
+            href="https://github.com/Dark-Vinaal/DevHub" 
+            target="_blank" 
+            rel="noreferrer" 
+            style={{ 
+              display: 'flex', 
+              alignItems: 'center', 
+              justifyContent: 'center', 
+              padding: '0.5rem', 
+              borderRadius: '0.5rem',
+              color: 'var(--text-primary)',
+              background: 'var(--bg-tertiary)',
+              border: '1px solid var(--border-color)',
+              transition: 'all 0.2s ease'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'var(--border-color)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'var(--bg-tertiary)';
+            }}
+          >
+            <Github size={20} />
           </a>
         </div>
       </div>
