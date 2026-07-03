@@ -9,6 +9,3 @@ dist-ssr/
 !.gitignore
 *.log
 *.tsbuildinfo
-
-# Documentation 
-apps.md
