@@ -27,11 +27,7 @@
 
 ## 📸 Preview
 
-> Replace this with your latest homepage screenshot.
-
-```md
-assets/devhub-home.png
-```
+![DevHub](https://github.com/Dark-Vinaal/DevHub/blob/main/assets/DevHub-Screenshot.png)
 
 ---
 
@@ -121,7 +117,10 @@ I --> J[External Website]
 ## 🚀 Getting Started
 
 ### View 
-Click This link to [View]() The Site DevHub 
+
+- Click This link to [View](https://devhub-tz.vercel.app/) The Site DevHub
+
+> Or if you want to do it locally then
 
 ### Clone the Repository
 
