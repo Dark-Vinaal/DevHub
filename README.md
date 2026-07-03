@@ -1,9 +1,10 @@
-````md
 ## 🚀 DevHub
 
-> **Everything Developers Need in One Place.**
+**Everything Developers Need in One Place.**
+ 
+`DevHub` is a modern, responsive developer resource platform that brings together AI tools, development resources, programming languages, downloads, Linux utilities, hosting platforms, learning resources, design tools, and much more—all through a clean, searchable interface.
 
-DevHub is a modern, responsive developer resource platform that brings together AI tools, development resources, programming languages, downloads, Linux utilities, hosting platforms, learning resources, design tools, and much more—all through a clean, searchable interface.
+> DevHub AKA Developer Hub is a 2nd version of TechyZone AKA ToolZone (Another one of my old project)
 
 ---
 
@@ -24,7 +25,7 @@ DevHub is a modern, responsive developer resource platform that brings together 
 
 ---
 
-# 📸 Preview
+## 📸 Preview
 
 > Replace this with your latest homepage screenshot.
 
@@ -34,7 +35,7 @@ assets/devhub-home.png
 
 ---
 
-# 🧰 Tech Stack
+## 🧰 Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
@@ -47,7 +48,7 @@ assets/devhub-home.png
 
 ---
 
-# 📂 Categories
+## 📂 Categories
 
 ```mermaid
 graph LR
@@ -69,7 +70,7 @@ A --> L[📦 More Categories]
 
 ---
 
-# 🏗️ Application Flow
+## 🏗️ Application Flow
 
 ```mermaid
 graph TD
@@ -93,7 +94,7 @@ I --> J[External Website]
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```txt
 📦 DevHub/
@@ -117,9 +118,12 @@ I --> J[External Website]
 
 ---
 
-# 🚀 Getting Started
+## 🚀 Getting Started
 
-## Clone the Repository
+### View 
+Click This link to [View]() The Site DevHub 
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Dark-Vinaal/DevHub.git
@@ -129,7 +133,7 @@ cd DevHub
 
 ---
 
-## Install Dependencies
+### Install Dependencies
 
 ```bash
 npm install
@@ -137,7 +141,7 @@ npm install
 
 ---
 
-## Start Development Server
+### Start Development Server
 
 ```bash
 npm run dev
@@ -145,7 +149,7 @@ npm run dev
 
 ---
 
-## Build for Production
+### Build for Production
 
 ```bash
 npm run build
@@ -153,7 +157,7 @@ npm run build
 
 ---
 
-# 🌐 Interface Overview
+## 🌐 Interface Overview
 
 ```mermaid
 graph LR
@@ -168,7 +172,7 @@ F --> G[Downloads]
 
 ---
 
-# 🌟 Why DevHub?
+## 🌟 Why DevHub?
 
 Instead of searching across dozens of different websites, DevHub centralizes developer resources into a single platform, making discovery faster, cleaner, and more productive.
 
@@ -182,11 +186,11 @@ Whether you're looking for:
 - 🎨 Design resources
 - 📚 Learning platforms
 
-DevHub provides quick access from one unified interface.
+> DevHub provides quick access from one unified interface.
 
 ---
 
-# 🛣️ Roadmap
+## 🛣️ Roadmap
 
 - [ ] User authentication
 - [ ] Cloud sync for bookmarks
@@ -201,7 +205,7 @@ DevHub provides quick access from one unified interface.
 
 ---
 
-# 🤝 Contributing
+## 🤝 Contributing
 
 Contributions, ideas, bug reports, and feature requests are always welcome.
 
@@ -228,22 +232,32 @@ git push origin feature/amazing-feature
 
 ---
 
-# 📄 License
+## 📄 License
 
-This project is licensed under the **MIT License**.
+This project is released under the **MIT License**, 
 
-See the [LICENSE](LICENSE) file for details.
+- ✔ You can use it  
+- ✔ You can modify it  
+- ✔ You can share it  
+- ✔ You can contribute  
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Vinaal R**
 
-- 🌐 GitHub: https://github.com/Dark-Vinaal
-- 💼 LinkedIn: https://www.linkedin.com/in/vinaal
+<p align="left"> 
+  <a href="https://github.com/Dark-Vinaal"> 
+    <img src="https://img.shields.io/badge/Open_GitHub_Profile-111827?style=for-the-badge&logo=github&logoColor=58A6FF"/> 
+  </a> 
+  <a href="https://www.linkedin.com/in/vinaal"> 
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=58A6FF"/> 
+  </a> 
+</p>
 
 ---
 
-⭐ If you found this project useful, consider giving it a star and sharing it with fellow developers!
-````
+> ⭐ If you found this project useful, consider giving it a star and sharing it with fellow developers!
+
+---
