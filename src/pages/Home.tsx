@@ -48,10 +48,10 @@ export default function Home({ tools }: HomeProps) {
           }}
         />
         
-        <h1 className="glow-text" style={{ fontSize: '3rem', marginBottom: '1rem', position: 'relative' }}>
+        <h1 className="glow-text home-title" style={{ fontSize: '3rem', marginBottom: '1rem', position: 'relative' }}>
           Everything Developers Need In One Place
         </h1>
-        <p style={{ fontSize: '1.25rem', color: 'var(--text-secondary)', maxWidth: '800px', margin: '0 auto 2rem', position: 'relative' }}>
+        <p className="home-subtitle" style={{ fontSize: '1.25rem', color: 'var(--text-secondary)', maxWidth: '800px', margin: '0 auto 2rem', position: 'relative' }}>
           Discover AI tools, development resources, downloads, Linux tools, design platforms, hosting providers, learning resources, and more.
         </p>
         

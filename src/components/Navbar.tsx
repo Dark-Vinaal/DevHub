@@ -8,14 +8,15 @@ interface NavbarProps {
 
 export default function Navbar({ toggleSidebar, openCommandPalette }: NavbarProps) {
   return (
-    <header className="glass" style={{ position: 'sticky', top: 0, zIndex: 40, borderBottom: '1px solid var(--border-color)' }}>
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1rem 1.5rem' }}>
+    <header className="glass navbar-container" style={{ position: 'sticky', top: 0, zIndex: 40, borderBottom: '1px solid var(--border-color)' }}>
+      <div className="navbar-inner" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1rem 1.5rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
           <button onClick={toggleSidebar} className="btn-outline" style={{ padding: '0.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <Menu size={20} />
           </button>
           
           <div 
+            className="navbar-search"
             onClick={openCommandPalette}
             style={{ 
               display: 'flex', 
@@ -39,13 +40,13 @@ export default function Navbar({ toggleSidebar, openCommandPalette }: NavbarProp
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-          <Link to="/downloads" className="btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }}>
+          <Link to="/downloads" className="btn-outline nav-btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }}>
             <Download size={16} />
-            <span>Downloads</span>
+            <span className="nav-text">Downloads</span>
           </Link>
-          <Link to="/bookmarks" className="btn-outline" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }}>
+          <Link to="/bookmarks" className="btn-outline nav-btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }}>
             <Bookmark size={16} />
-            <span>Bookmarks</span>
+            <span className="nav-text">Bookmarks</span>
           </Link>
           <a 
             href="https://github.com/Dark-Vinaal/DevHub" 

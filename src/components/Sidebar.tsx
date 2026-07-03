@@ -31,7 +31,7 @@ export const categoryMeta: Record<string, { icon: React.ReactNode; label: string
   'open-source-discovery': { icon: <Globe size={18} />, label: 'Open Source', order: 20 },
 };
 
-export default function Sidebar({ isOpen, tools }: SidebarProps) {
+export default function Sidebar({ isOpen, setIsOpen, tools }: SidebarProps) {
   const categories = Array.from(new Set(tools.map(t => t.category))).filter(Boolean);
   
   // Sort categories by defined order, then alphabetically for unknown
@@ -44,6 +44,7 @@ export default function Sidebar({ isOpen, tools }: SidebarProps) {
 
   return (
     <motion.aside 
+      className="sidebar-container"
       initial={false}
       animate={{ 
         width: isOpen ? 280 : 0, 
@@ -61,7 +62,7 @@ export default function Sidebar({ isOpen, tools }: SidebarProps) {
       }}
     >
       <div style={{ padding: '1.5rem', width: 280 }}>
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '2rem' }}>
+        <Link to="/" onClick={() => { if (typeof window !== 'undefined' && window.innerWidth <= 768) setIsOpen(false); }} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '2rem' }}>
           <div style={{ background: 'var(--accent-secondary)', padding: '0.5rem', borderRadius: '0.5rem', display: 'flex' }}>
             <Wrench size={20} color="white" />
           </div>
@@ -78,6 +79,7 @@ export default function Sidebar({ isOpen, tools }: SidebarProps) {
               <NavLink 
                 key={i} 
                 to={`/category/${cat}`}
+                onClick={() => { if (typeof window !== 'undefined' && window.innerWidth <= 768) setIsOpen(false); }}
                 style={({ isActive }) => ({
                   display: 'flex',
                   alignItems: 'center',

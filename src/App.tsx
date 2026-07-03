@@ -11,7 +11,7 @@ import toolsData from './data/tools.json';
 
 function App() {
   const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
-  const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(typeof window !== 'undefined' ? window.innerWidth > 768 : true);
 
   // Ctrl+K to open Command Palette
   useEffect(() => {
